@@ -1,7 +1,7 @@
 {
   "id": "dark-troll-festival-2027",
   "name": "Dark Troll Festival",
-  "version": 3,
+  "version": 4,
   "year": 2027,
   "defaultLang": "en",
   "visible": true,
@@ -151,6 +151,48 @@
       "url": "https://open.spotify.com/artist/10AROE3jG5grMdhlNyZiWo",
       "type": "spotify",
       "artistId": "mol"
+    },
+    {
+      "id": "la16",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3VpeFffs8oP9DvUPJaAhxF",
+      "type": "spotify",
+      "artistId": "mahnwache"
+    },
+    {
+      "id": "la17",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3GtxaBH62zmzCREWCL5Rdr",
+      "type": "spotify",
+      "artistId": "schwarzwasser"
+    },
+    {
+      "id": "la18",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/77H7WLYHNHy0klUy1fGXIi",
+      "type": "spotify",
+      "artistId": "suidakra"
+    },
+    {
+      "id": "la19",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/1WsJriCXwubpF7yznQFvyP",
+      "type": "spotify",
+      "artistId": "sumerian-tombs"
+    },
+    {
+      "id": "la20",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/2xbOpaJ8n2zn5zcLtmdWPM",
+      "type": "spotify",
+      "artistId": "surturs-lohe"
+    },
+    {
+      "id": "la21",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/0Y0EyuFJzMezpfiqN2060f",
+      "type": "spotify",
+      "artistId": "wolfchant"
     }
   ],
   "artists": [
@@ -419,6 +461,98 @@
       ],
       "country": "de",
       "globalId": "traktates"
+    },
+    {
+      "id": "mahnwache",
+      "name": "Mahnwache",
+      "imageUrl": "a17.jpg",
+      "description": "Atmospheric black metal band from the Netherlands, formed in 2024 around singer Maria the Sinner and guitarist Jurran van den Brink. After their debut single Mahnwache in December 2024, they released the EP Himmelsfahrt Kommando in 2025, a journey through the stages of death.",
+      "dayDate": null,
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Atmospheric Black Metal"
+      ],
+      "country": "nl",
+      "globalId": "mahnwache"
+    },
+    {
+      "id": "schwarzwasser",
+      "name": "Schwarzwasser",
+      "imageUrl": "a18.jpg",
+      "description": "German atmospheric black metal duo formed in 2024 by Tim and Simon. After the EP Von Wahn und Sehnsucht (2025), they released their debut album In stillem Grund in October 2026 via House of Inkantation, blending traditional atmospheric black metal with modern elements.",
+      "dayDate": null,
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Atmospheric Black Metal"
+      ],
+      "country": "de",
+      "globalId": "schwarzwasser"
+    },
+    {
+      "id": "suidakra",
+      "name": "Suidakra",
+      "imageUrl": "a19.jpg",
+      "description": "Melodic death and folk metal band from the Düsseldorf area, founded in 1994 by guitarist and vocalist Arkadius Antonik, whose first name spelled backwards gave the band its name. Known for their Celtic-inspired themes and melodies, Suidakra have released more than a dozen albums and toured as far as India and East Asia.",
+      "dayDate": null,
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Folk Metal",
+        "Melodic Death Metal"
+      ],
+      "country": "de",
+      "globalId": "suidakra"
+    },
+    {
+      "id": "sumerian-tombs",
+      "name": "Sumerian Tombs",
+      "imageUrl": "a20.jpg",
+      "description": "Black metal band from Cologne, Germany, formed in 2020, playing what they describe as epic vampyric black metal drawing on Sumerian mythology. Signed to Ván Records, Sumerian Tombs released their self-titled debut in 2022 and Age of Eternal Night in 2025.",
+      "dayDate": null,
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "country": "de",
+      "globalId": "sumerian-tombs"
+    },
+    {
+      "id": "surturs-lohe",
+      "name": "Surturs Lohe",
+      "imageUrl": "a21.jpg",
+      "description": "Pagan black metal band from Meiningen, Thuringia, founded in 1996 by Ragnfalt and Tristan, with members previously active in Tumulus. Named after the fire giant Surtr from Norse mythology, they released Vor Walvaters Thron in 2002, regarded as a classic of German pagan metal.",
+      "dayDate": null,
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Pagan Black Metal"
+      ],
+      "country": "de",
+      "globalId": "surturs-lohe"
+    },
+    {
+      "id": "wolfchant",
+      "name": "Wolfchant",
+      "imageUrl": "a22.jpg",
+      "description": "Pagan metal band from St. Oswald in the Bavarian Forest, formed in 2003. One of Germany's longest-serving pagan metal acts, Wolfchant helped shape the mid-2000s pagan metal wave with A Pagan Storm, and are known for the interplay of harsh screams and clean vocals from their two frontmen.",
+      "dayDate": null,
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Pagan Metal",
+        "Folk Metal"
+      ],
+      "country": "de",
+      "globalId": "wolfchant"
     }
   ],
   "translations": [
@@ -492,6 +626,30 @@
         {
           "id": "traktates",
           "description": "Deutsche Black-Metal-Band aus Köthen (Anhalt) in Sachsen-Anhalt, 2018 von Musikern verschiedener früherer Bands gegründet. Ihr roher, atmosphärischer Stil ist auf dem 2025 in Eigenregie veröffentlichten Debütalbum Koenig in Thule zu hören."
+        },
+        {
+          "id": "mahnwache",
+          "description": "Atmosphärische Black-Metal-Band aus den Niederlanden, 2024 um Sängerin Maria the Sinner und Gitarrist Jurran van den Brink gegründet. Nach der Debütsingle Mahnwache im Dezember 2024 erschien 2025 die EP Himmelsfahrt Kommando, eine Reise durch die Stadien des Todes."
+        },
+        {
+          "id": "schwarzwasser",
+          "description": "Deutsches Atmospheric-Black-Metal-Duo, 2024 von Tim und Simon gegründet. Nach der EP Von Wahn und Sehnsucht (2025) erschien im Oktober 2026 über House of Inkantation ihr Debütalbum In stillem Grund, das ursprünglichen atmosphärischen Black Metal mit modernen Elementen verbindet."
+        },
+        {
+          "id": "suidakra",
+          "description": "Melodic-Death- und Folk-Metal-Band aus dem Raum Düsseldorf, 1994 von Gitarrist und Sänger Arkadius Antonik gegründet, dessen rückwärts geschriebener Vorname der Band ihren Namen gab. Bekannt für keltisch inspirierte Themen und Melodien, haben Suidakra mehr als ein Dutzend Alben veröffentlicht und bis nach Indien und Ostasien getourt."
+        },
+        {
+          "id": "sumerian-tombs",
+          "description": "Black-Metal-Band aus Köln, Deutschland, gegründet 2020, die ihren Stil als epischen, vampyrischen Black Metal mit Bezug zur sumerischen Mythologie beschreibt. Bei Ván Records unter Vertrag, veröffentlichten Sumerian Tombs 2022 ihr selbstbetiteltes Debüt und 2025 Age of Eternal Night."
+        },
+        {
+          "id": "surturs-lohe",
+          "description": "Pagan-Black-Metal-Band aus Meiningen, Thüringen, 1996 von Ragnfalt und Tristan gegründet; einige Mitglieder waren zuvor bei Tumulus aktiv. Benannt nach dem Feuerriesen Surtur aus der nordischen Mythologie, veröffentlichten sie 2002 Vor Walvaters Thron, das als Klassiker des deutschen Pagan Metal gilt."
+        },
+        {
+          "id": "wolfchant",
+          "description": "Pagan-Metal-Band aus St. Oswald im Bayerischen Wald, gegründet 2003. Als eine der dienstältesten Pagan-Metal-Bands Deutschlands prägten Wolfchant mit A Pagan Storm die Pagan-Metal-Welle Mitte der 2000er-Jahre mit und sind für das Zusammenspiel von harschen Screams und Klargesang ihrer beiden Frontmänner bekannt."
         }
       ],
       "news": [

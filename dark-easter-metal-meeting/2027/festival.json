@@ -1,7 +1,7 @@
 {
   "id": "dark-easter-metal-meeting-2027",
   "name": "Dark Easter Metal Meeting",
-  "version": 4,
+  "version": 5,
   "year": 2027,
   "defaultLang": "en",
   "visible": true,
@@ -250,6 +250,41 @@
       "url": "https://open.spotify.com/artist/0ldxLPthEoeVvYvcg34Ije",
       "type": "spotify",
       "artistId": "winselmutter"
+    },
+    {
+      "id": "la1",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/7FhkwcO8Jd7BRWdllBpXBJ",
+      "type": "spotify",
+      "artistId": "rotting-christ"
+    },
+    {
+      "id": "la2",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/4sgTqbA7htxYkRRJBPZIom",
+      "type": "spotify",
+      "artistId": "thy-catafalque"
+    },
+    {
+      "id": "la3",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3HfXtfhLJqJALdgoWAnjKt",
+      "type": "spotify",
+      "artistId": "sunken"
+    },
+    {
+      "id": "la4",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/1Yj3Q9JEqpFCytALOgE1oI",
+      "type": "spotify",
+      "artistId": "nazghor"
+    },
+    {
+      "id": "la5",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/5HCmYx7K5dk5s2iPBVqsov",
+      "type": "spotify",
+      "artistId": "fvneral-fvkk"
     }
   ],
   "artists": [
@@ -656,6 +691,81 @@
       ],
       "country": "de",
       "globalId": "winselmutter"
+    },
+    {
+      "id": "rotting-christ",
+      "name": "Rotting Christ",
+      "imageUrl": "a17.jpg",
+      "description": "Black metal band from Athens, Greece, formed in 1987 around brothers Sakis and Themis Tolis. Pioneers of the Hellenic black metal sound since their 1993 debut Thy Mighty Contract, Rotting Christ have evolved into a ritualistic, mid-paced style and are signed to Season of Mist.",
+      "dayDate": "2027-03-28",
+      "startTime": null,
+      "endTime": null,
+      "annotation": "'Thy Mighty Contract' set, featuring former band members on stage for the first time in over 30 years.",
+      "genres": [
+        "Hellenic Black Metal"
+      ],
+      "country": "gr",
+      "globalId": "rotting-christ"
+    },
+    {
+      "id": "thy-catafalque",
+      "name": "Thy Catafalque",
+      "imageUrl": "a18.jpg",
+      "description": "Avant-garde metal project founded in 1998 in Makó, Hungary, by multi-instrumentalist Tamás Kátai. Blending black metal with folk, electronic and ambient elements, Thy Catafalque have built a unique, genre-defying catalogue and are signed to Season of Mist.",
+      "dayDate": "2027-03-28",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Avant-garde Black Metal"
+      ],
+      "country": "hu",
+      "globalId": "thy-catafalque"
+    },
+    {
+      "id": "sunken",
+      "name": "Sunken",
+      "imageUrl": "a19.jpg",
+      "description": "Atmospheric black metal band from Aarhus, Denmark, formed in 2013. Sunken craft long, melancholic and immersive compositions and are signed to Eisenwald.",
+      "dayDate": "2027-03-27",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Atmospheric Black Metal"
+      ],
+      "country": "dk",
+      "globalId": "sunken"
+    },
+    {
+      "id": "nazghor",
+      "name": "Nazghor",
+      "imageUrl": "a20.jpg",
+      "description": "Black metal band from Uppsala, Sweden, formed in 2012. Nazghor play fast, aggressive and melodic black metal in the classic Swedish tradition and are signed to Solistitium Records.",
+      "dayDate": "2027-03-28",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "country": "se",
+      "globalId": "nazghor"
+    },
+    {
+      "id": "fvneral-fvkk",
+      "name": "Fvneral Fvkk",
+      "imageUrl": "a21.jpg",
+      "description": "Epic doom metal band from Hamburg, Germany, formed in 2015. Appearing on stage as a congregation of clergymen, Fvneral Fvkk pair towering, majestic doom with lyrics drawn from documented abuse and corruption within religious institutions; their debut album Carnal Confessions appeared in 2019.",
+      "dayDate": "2027-03-28",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Epic Doom Metal"
+      ],
+      "country": "de",
+      "globalId": "fvneral-fvkk"
     }
   ],
   "translations": [
@@ -785,6 +895,27 @@
         {
           "id": "winselmutter",
           "description": "Winselmutter sind eine deutsche Old-School-Black-Metal-Band aus Osnabrück, gegründet 2024. Nach einem Proberaum-Demo erschien 2025 ihr Debütalbum Schattentod in der Leibeswelt, 2026 gefolgt von der EP Ketzergeyst."
+        },
+        {
+          "id": "rotting-christ",
+          "description": "Black-Metal-Band aus Athen, Griechenland, 1987 um die Brüder Sakis und Themis Tolis gegründet. Als Pioniere des hellenischen Black Metal seit ihrem Debüt Thy Mighty Contract von 1993 haben sich Rotting Christ zu einem ritualhaften Midtempo-Stil entwickelt; sie stehen bei Season of Mist unter Vertrag.",
+          "annotation": "Set zu „Thy Mighty Contract“, erstmals seit über 30 Jahren mit ehemaligen Bandmitgliedern auf der Bühne."
+        },
+        {
+          "id": "thy-catafalque",
+          "description": "Avantgarde-Metal-Projekt, 1998 im ungarischen Makó von Multiinstrumentalist Tamás Kátai gegründet. Mit einer Verbindung aus Black Metal, Folk, Elektronik und Ambient hat Thy Catafalque einen einzigartigen, genreübergreifenden Katalog geschaffen und steht bei Season of Mist unter Vertrag."
+        },
+        {
+          "id": "sunken",
+          "description": "Atmosphärische Black-Metal-Band aus Aarhus, Dänemark, gegründet 2013. Sunken schaffen lange, melancholische und vereinnahmende Kompositionen und stehen bei Eisenwald unter Vertrag."
+        },
+        {
+          "id": "nazghor",
+          "description": "Black-Metal-Band aus Uppsala, Schweden, gegründet 2012. Nazghor spielen schnellen, aggressiven und melodischen Black Metal in klassischer schwedischer Tradition und stehen bei Solistitium Records unter Vertrag."
+        },
+        {
+          "id": "fvneral-fvkk",
+          "description": "Epic-Doom-Metal-Band aus Hamburg, gegründet 2015. Auf der Bühne als Kongregation von Geistlichen auftretend, verbinden Fvneral Fvkk erhabenen, monumentalen Doom mit Texten über dokumentierten Missbrauch und Korruption in religiösen Institutionen; ihr Debütalbum Carnal Confessions erschien 2019."
         }
       ],
       "links": [

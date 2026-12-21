@@ -1040,7 +1040,13 @@
       "Heavy Metal"
     ],
     "country": "de",
-    "popularity": 4
+    "popularity": 4,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/6uyCfgv8FWIc2mifriVXqw",
+        "type": "spotify"
+      }
+    ]
   },
   {
     "id": "parasite-inc",
@@ -1933,7 +1939,13 @@
       "Black Metal"
     ],
     "country": "de",
-    "popularity": 4
+    "popularity": 4,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/49t1kAPqYOFmSz1gc5ZKjL",
+        "type": "spotify"
+      }
+    ]
   },
   {
     "id": "black-sails",
@@ -6530,5 +6542,544 @@
       }
     ],
     "popularity": 1
+  },
+  {
+    "id": "architects",
+    "name": "Architects",
+    "description": "British metalcore band from Brighton, formed in 2004 by twin brothers Dan and Tom Searle, with Sam Carter on vocals since 2007's Ruin. One of the genre's biggest acts, they topped the UK albums chart with For Those That Wish to Exist (2021) and released The Sky, the Earth & All Between in 2025.",
+    "genres": [
+      "Metalcore"
+    ],
+    "country": "gb",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "malevolence",
+    "name": "Malevolence",
+    "description": "Heavy hardcore and groove metal band from Sheffield, England, formed in 2010. Known for crushing riffs paired with catchy guitar melodies, Malevolence are signed to Nuclear Blast Records.",
+    "genres": [
+      "Metalcore",
+      "Hardcore"
+    ],
+    "country": "gb",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/7KFv5Cni7kseXWHJnnejXk",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "caliban",
+    "name": "Caliban",
+    "description": "Metalcore band from Essen, Germany, formed in 1997 and one of the pioneers of the genre in Europe. Signed to Century Media Records, Caliban celebrate their 30th anniversary in 2027.",
+    "genres": [
+      "Metalcore"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/1oeo6cC9Fqa2bxxv67qBQL",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "nile",
+    "name": "Nile",
+    "description": "Brutal technical death metal band from Greenville, South Carolina, formed in 1993. Nile are known for their lyrical and musical fascination with ancient Egyptian history and mythology, and are signed to Napalm Records.",
+    "genres": [
+      "Technical Death Metal"
+    ],
+    "country": "us",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3v3VSKylQE69ztn5TUVlFE",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "infected-rain",
+    "name": "Infected Rain",
+    "description": "Modern metal band from Chișinău, Moldova, formed in 2008 around vocalist Lena Scissorhands. Signed to Napalm Records, they have built a large international following through relentless touring and albums such as Endorphin (2019), Ecdysis (2022) and Time (2024).",
+    "genres": [
+      "Metalcore",
+      "Modern Metal"
+    ],
+    "country": "md",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/7duRZcBRPWVChY0xOyp6DY",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "brand-of-sacrifice",
+    "name": "Brand of Sacrifice",
+    "description": "Deathcore band from Toronto, Canada, formed in 2018 and heavily inspired by Kentaro Miura's manga Berserk, from which they take their name. Their cinematic, brutal sound has made albums such as God Hand (2019) and Lifeblood (2021) favourites of the modern deathcore scene.",
+    "genres": [
+      "Deathcore"
+    ],
+    "country": "ca",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/4d6Rawrese4OLF1zZCztod",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "april-art",
+    "name": "April Art",
+    "description": "Alternative rock and metal band from Gießen, Germany, formed in 2014 and fronted by singer Lisa-Marie Watz. Their energetic sound blends heavy guitars with electronic and hip-hop influences, heard on albums such as Rise & Fall (2019) and Rodeo (2024).",
+    "genres": [
+      "Alternative Metal",
+      "Modern Rock"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/5SIU6vqESwt2muetzRSX7f",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "eihwar",
+    "name": "Eihwar",
+    "description": "French duo formed in 2023 by vocalist Asrunn and multi-instrumentalist Mark, playing what they call Viking war trance: Nordic folk and shamanic drums fused with pulsating electronic beats. Signed to Season of Mist, they rose quickly through viral online videos and a support slot with The HU.",
+    "genres": [
+      "Viking Folk",
+      "Electronic"
+    ],
+    "country": "fr",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/2VFxoCJQPfQauZujESPjQK",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "elwood-stray",
+    "name": "Elwood Stray",
+    "description": "Modern post-hardcore and metalcore band from Essen, Germany, formed in 2016. Signed to Out of Line Music in 2022, they released their debut album Gone With the Flow in 2023, followed by Descending in 2026.",
+    "genres": [
+      "Post-Hardcore",
+      "Metalcore"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/6n5DUGtIWYMurrtVt7IdZr",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "ankor",
+    "name": "Ankor",
+    "description": "Band from Tarragona, Catalonia, formed in 2003. Starting out in heavy and power metal, Ankor evolved into a modern alternative metal act with metalcore influences and built a growing international fan base through extensive touring; they are signed to UNFD.",
+    "genres": [
+      "Alternative Metal",
+      "Metalcore"
+    ],
+    "country": "es",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/6wADzvUWqgYWXigndo6Mmj",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "stillbirth",
+    "name": "Stillbirth",
+    "description": "Brutal death metal and deathcore band from Hagen, North Rhine-Westphalia, formed in 1999. Known for their tongue-in-cheek beach and surf image, Stillbirth deliver slamming beatdowns, pig squeals and blast beats, and are signed to Reigning Phoenix Music.",
+    "genres": [
+      "Brutal Death Metal",
+      "Slam"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3zBRwsfsphAy6eNvh2bPiG",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "dust-bolt",
+    "name": "Dust Bolt",
+    "description": "Thrash metal band from Landsberg am Lech, Bavaria, formed in 2007. Dust Bolt are known for energetic, high-speed live shows and are among the leading acts of Germany's younger thrash generation.",
+    "genres": [
+      "Thrash Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/4YTVF2l3v9pGQz1QbUfg2q",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "venues",
+    "name": "Venues",
+    "description": "Post-hardcore band from Stuttgart, Germany, originally formed as Break Down a Venue and renamed Venues in 2017. Combining female and male vocals with heavy riffs and catchy hooks, they released Aspire (2018), Solace (2021) and Transience (2024) via Arising Empire.",
+    "genres": [
+      "Post-Hardcore",
+      "Metalcore"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/21LZjxwncsHeKlwA2XPKEd",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "fleshcrawl",
+    "name": "Fleshcrawl",
+    "description": "Death metal band from Illertissen, Bavaria, formed in 1991. One of Germany's longest-running old-school death metal acts, Fleshcrawl are devoted to the Swedish-style sound, as heard on their 2000 album As Blood Rains from the Sky... We Walk the Path of Endless Fire.",
+    "genres": [
+      "Death Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/0twjYtmupRm0bI8UxhGd0S",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "the-wildhearts",
+    "name": "The Wildhearts",
+    "description": "Rock band from Newcastle upon Tyne, England, formed in 1989 by singer and guitarist Ginger after his exit from the Quireboys. Blending hard rock riffs with punk energy and power-pop melodies, they broke through with their 1993 debut Earth vs the Wildhearts; Ginger remains the band's only constant member.",
+    "genres": [
+      "Hard Rock"
+    ],
+    "country": "gb",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/6bz0ztmnpeofmoFksV3DqL",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "hurakan",
+    "name": "Hurakan",
+    "description": "Deathcore band from Amiens, France, formed in 2015. Hurakan combine brutal deathcore with heavy slam influences and technical riffing, and are signed to Lacerated Enemy Records.",
+    "genres": [
+      "Deathcore",
+      "Slam"
+    ],
+    "country": "fr",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/5w35Gt5153qhoSwR4MVtEU",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "saint-city-orchestra",
+    "name": "Saint City Orchestra",
+    "description": "Irish folk punk band from St. Gallen, Switzerland. Starting out with covers before writing their own songs, they released a self-titled EP in 2017 and the album Chaos in 2018, and have played hundreds of high-energy party shows across Europe.",
+    "genres": [
+      "Folk Punk"
+    ],
+    "country": "ch",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/76O3cqwlJRuvMLP07lD2I2",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "sworn",
+    "name": "Sworn",
+    "description": "Melodic black metal band from Bergen, Norway, formed in 2005. Over several albums Sworn have refined a style that pairs icy tremolo riffing with strong melodies and an epic, atmospheric sense of arrangement.",
+    "genres": [
+      "Melodic Black Metal"
+    ],
+    "country": "no",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/08gKW64lS9Yfg79BZIc4PS",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "knife",
+    "name": "Knife",
+    "description": "Blackened speed metal and punk band from Marburg, Hesse, formed in 2019. Straddling raw heavy metal, black metal and punk, Knife are known for explosive live shows and are signed to Napalm Records.",
+    "genres": [
+      "Speed Metal",
+      "Black Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/2k5WPvJQocZ1nqyPjIwB1K",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "ambush",
+    "name": "Ambush",
+    "description": "Traditional heavy metal band from Växjö, Sweden, formed in 2013. Ambush play classic, riff-driven heavy metal with soaring vocals in the vein of the 1980s greats, and are signed to Napalm Records.",
+    "genres": [
+      "Heavy Metal"
+    ],
+    "country": "se",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/5ZnuwxU3BQDmhQSdZO743a",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "velvet-rush",
+    "name": "Velvet Rush",
+    "description": "Female-fronted hard rock band from Hamburg, Germany, led by singer Sandra Lian. Rooted in 1970s rock with psychedelic touches, they released their debut album Trail of Gold in 2025; a second album, Black Storm, is announced for 2027 on Frontiers Music.",
+    "genres": [
+      "Hard Rock"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/2MorUzc2WoEC4CA8VKjRuK",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "seasons-in-black",
+    "name": "Seasons in Black",
+    "description": "Extreme metal band from Neukirchen beim Heiligen Blut, Bavaria, formed in 1996. Mixing black, death and doom metal, Seasons in Black released Deadtime Stories (2005), The Swansong Diearies (2013) and Anthropocene (2025).",
+    "genres": [
+      "Black Metal",
+      "Death Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/7wD8wvpCVxcQhLC9eoTGO1",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "saurom",
+    "name": "Saurom",
+    "description": "Folk metal band from San Fernando, Andalusia, formed in 1996. Blending Celtic, traditional and medieval influences with metal, Saurom are among the best-known folk metal acts in Spain and Latin America.",
+    "genres": [
+      "Folk Metal",
+      "Power Metal"
+    ],
+    "country": "es",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/4B2Iosqk1yAbGbx08My1fM",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "a-secret-revealed",
+    "name": "A Secret Revealed",
+    "description": "Post-metal band from Würzburg, Germany, formed in 2012. Having started out in post-hardcore, A Secret Revealed now blend dark, death metal-tinged passages with bittersweet melodic post-metal, and are signed to Lifeforce Records.",
+    "genres": [
+      "Post-Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/0Sa8qyZPDCC0MIsYfbL9e0",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "rotting-christ",
+    "name": "Rotting Christ",
+    "description": "Black metal band from Athens, Greece, formed in 1987 around brothers Sakis and Themis Tolis. Pioneers of the Hellenic black metal sound since their 1993 debut Thy Mighty Contract, Rotting Christ have evolved into a ritualistic, mid-paced style and are signed to Season of Mist.",
+    "genres": [
+      "Hellenic Black Metal"
+    ],
+    "country": "gr",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/7FhkwcO8Jd7BRWdllBpXBJ",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "thy-catafalque",
+    "name": "Thy Catafalque",
+    "description": "Avant-garde metal project founded in 1998 in Makó, Hungary, by multi-instrumentalist Tamás Kátai. Blending black metal with folk, electronic and ambient elements, Thy Catafalque have built a unique, genre-defying catalogue and are signed to Season of Mist.",
+    "genres": [
+      "Avant-garde Black Metal"
+    ],
+    "country": "hu",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/4sgTqbA7htxYkRRJBPZIom",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "sunken",
+    "name": "Sunken",
+    "description": "Atmospheric black metal band from Aarhus, Denmark, formed in 2013. Sunken craft long, melancholic and immersive compositions and are signed to Eisenwald.",
+    "genres": [
+      "Atmospheric Black Metal"
+    ],
+    "country": "dk",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3HfXtfhLJqJALdgoWAnjKt",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "nazghor",
+    "name": "Nazghor",
+    "description": "Black metal band from Uppsala, Sweden, formed in 2012. Nazghor play fast, aggressive and melodic black metal in the classic Swedish tradition and are signed to Solistitium Records.",
+    "genres": [
+      "Black Metal"
+    ],
+    "country": "se",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/1Yj3Q9JEqpFCytALOgE1oI",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "fvneral-fvkk",
+    "name": "Fvneral Fvkk",
+    "description": "Epic doom metal band from Hamburg, Germany, formed in 2015. Appearing on stage as a congregation of clergymen, Fvneral Fvkk pair towering, majestic doom with lyrics drawn from documented abuse and corruption within religious institutions; their debut album Carnal Confessions appeared in 2019.",
+    "genres": [
+      "Epic Doom Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/5HCmYx7K5dk5s2iPBVqsov",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "kampfar",
+    "name": "Kampfar",
+    "description": "Pagan black metal band from Norway, formed in 1994 by vocalist Dolk and guitarist Thomas. Drawing on Norwegian folklore and mythology, Kampfar are known for their fierce, atmospheric sound and intense live shows, and are signed to Indie Recordings.",
+    "genres": [
+      "Pagan Black Metal"
+    ],
+    "country": "no",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/35nZyw3d7OIbhGeqBEPIYQ",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "mahnwache",
+    "name": "Mahnwache",
+    "description": "Atmospheric black metal band from the Netherlands, formed in 2024 around singer Maria the Sinner and guitarist Jurran van den Brink. After their debut single Mahnwache in December 2024, they released the EP Himmelsfahrt Kommando in 2025, a journey through the stages of death.",
+    "genres": [
+      "Atmospheric Black Metal"
+    ],
+    "country": "nl",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3VpeFffs8oP9DvUPJaAhxF",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "schwarzwasser",
+    "name": "Schwarzwasser",
+    "description": "German atmospheric black metal duo formed in 2024 by Tim and Simon. After the EP Von Wahn und Sehnsucht (2025), they released their debut album In stillem Grund in October 2026 via House of Inkantation, blending traditional atmospheric black metal with modern elements.",
+    "genres": [
+      "Atmospheric Black Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3GtxaBH62zmzCREWCL5Rdr",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "suidakra",
+    "name": "Suidakra",
+    "description": "Melodic death and folk metal band from the Düsseldorf area, founded in 1994 by guitarist and vocalist Arkadius Antonik, whose first name spelled backwards gave the band its name. Known for their Celtic-inspired themes and melodies, Suidakra have released more than a dozen albums and toured as far as India and East Asia.",
+    "genres": [
+      "Folk Metal",
+      "Melodic Death Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/77H7WLYHNHy0klUy1fGXIi",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "surturs-lohe",
+    "name": "Surturs Lohe",
+    "description": "Pagan black metal band from Meiningen, Thuringia, founded in 1996 by Ragnfalt and Tristan, with members previously active in Tumulus. Named after the fire giant Surtr from Norse mythology, they released Vor Walvaters Thron in 2002, regarded as a classic of German pagan metal.",
+    "genres": [
+      "Pagan Black Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/2xbOpaJ8n2zn5zcLtmdWPM",
+        "type": "spotify"
+      }
+    ]
+  },
+  {
+    "id": "wolfchant",
+    "name": "Wolfchant",
+    "description": "Pagan metal band from St. Oswald in the Bavarian Forest, formed in 2003. One of Germany's longest-serving pagan metal acts, Wolfchant helped shape the mid-2000s pagan metal wave with A Pagan Storm, and are known for the interplay of harsh screams and clean vocals from their two frontmen.",
+    "genres": [
+      "Pagan Metal",
+      "Folk Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/0Y0EyuFJzMezpfiqN2060f",
+        "type": "spotify"
+      }
+    ]
   }
 ]

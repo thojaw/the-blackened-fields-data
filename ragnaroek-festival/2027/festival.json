@@ -1,7 +1,7 @@
 {
   "id": "ragnaroek-festival-2027",
   "name": "Ragnarök Festival",
-  "version": 8,
+  "version": 9,
   "year": 2027,
   "defaultLang": "en",
   "runningOrderExists": false,
@@ -249,6 +249,13 @@
       "url": "https://open.spotify.com/artist/5eQdTFqi7qKIq21nVEtGTs",
       "type": "spotify",
       "artistId": "nornir"
+    },
+    {
+      "id": "la1",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/35nZyw3d7OIbhGeqBEPIYQ",
+      "type": "spotify",
+      "artistId": "kampfar"
     }
   ],
   "artists": [
@@ -692,6 +699,21 @@
       ],
       "country": "de",
       "globalId": "nornir"
+    },
+    {
+      "id": "kampfar",
+      "name": "Kampfar",
+      "imageUrl": "a29.jpg",
+      "description": "Pagan black metal band from Norway, formed in 1994 by vocalist Dolk and guitarist Thomas. Drawing on Norwegian folklore and mythology, Kampfar are known for their fierce, atmospheric sound and intense live shows, and are signed to Indie Recordings.",
+      "dayDate": null,
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Pagan Black Metal"
+      ],
+      "country": "no",
+      "globalId": "kampfar"
     }
   ],
   "translations": [
@@ -817,6 +839,10 @@
         {
           "id": "nornir",
           "description": "Deutsche Black-Metal-Band, 2014 im sächsischen Freiberg gegründet. Inspiriert von nordischer Mythologie, Natur und Spiritualität veröffentlichten sie die Alben Verdandi (2019) und Skuld (2023) über Northern Silence Productions."
+        },
+        {
+          "id": "kampfar",
+          "description": "Pagan-Black-Metal-Band aus Norwegen, 1994 von Sänger Dolk und Gitarrist Thomas gegründet. Inspiriert von norwegischer Folklore und Mythologie sind Kampfar für ihren wilden, atmosphärischen Sound und intensive Liveshows bekannt; sie stehen bei Indie Recordings unter Vertrag."
         }
       ]
     }
