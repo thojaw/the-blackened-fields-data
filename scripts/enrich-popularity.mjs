@@ -108,7 +108,14 @@ async function lastfmArtistInfo(name, apiKey) {
 
   const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
   const data = await res.json();
-  if (data.error) return { found: false };
+  // Only Last.fm error 6 ("The artist you supplied could not be found") means
+  // the artist genuinely has no record. Any other error (10 = invalid API
+  // key, 26 = suspended key, 29 = rate limit, 8/11/16 = service problems)
+  // says nothing about the artist and must not be scored as popularity 1 --
+  // that once silently wrote popularity=1 for every artist in a run whose
+  // key was rejected.
+  if (data.error === 6) return { found: false };
+  if (data.error) throw new Error(`Last.fm error ${data.error}: ${data.message ?? "unknown"}`);
 
   const listeners = Number(data.artist?.stats?.listeners ?? 0);
   const mbName = data.artist?.name;
@@ -145,12 +152,14 @@ async function main() {
     }
 
     let changed = 0;
+    let errors = 0;
     for (const artist of toProcess) {
       let result;
       try {
         result = await lastfmArtistInfo(artist.name, apiKey);
       } catch (err) {
         console.log(`  [error]     ${artist.name}: ${err.message}`);
+        errors++;
         await sleep(REQUEST_DELAY_MS);
         continue;
       }
@@ -184,6 +193,10 @@ async function main() {
       console.log("No changes to write.");
     } else {
       console.log("Dry run only -- pass --write to apply results.");
+    }
+    if (errors > 0) {
+      console.error(`${errors} lookup(s) failed (left unset) -- check LASTFM_API_KEY / Last.fm status.`);
+      process.exitCode = 1;
     }
   }
 }
