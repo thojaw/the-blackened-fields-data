@@ -518,6 +518,202 @@
       "url": "https://open.spotify.com/artist/72SRvs1RAnSZxYtkk8CTZk",
       "type": "spotify",
       "artistId": "capacopter"
+    },
+    {
+      "id": "la1",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv",
+      "type": "spotify",
+      "artistId": "architects"
+    },
+    {
+      "id": "la2",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/7KFv5Cni7kseXWHJnnejXk",
+      "type": "spotify",
+      "artistId": "malevolence"
+    },
+    {
+      "id": "la3",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/1oeo6cC9Fqa2bxxv67qBQL",
+      "type": "spotify",
+      "artistId": "caliban"
+    },
+    {
+      "id": "la4",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3v3VSKylQE69ztn5TUVlFE",
+      "type": "spotify",
+      "artistId": "nile"
+    },
+    {
+      "id": "la5",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/7duRZcBRPWVChY0xOyp6DY",
+      "type": "spotify",
+      "artistId": "infected-rain"
+    },
+    {
+      "id": "la6",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/6uyCfgv8FWIc2mifriVXqw",
+      "type": "spotify",
+      "artistId": "heavysaurus"
+    },
+    {
+      "id": "la7",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/4d6Rawrese4OLF1zZCztod",
+      "type": "spotify",
+      "artistId": "brand-of-sacrifice"
+    },
+    {
+      "id": "la8",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/5SIU6vqESwt2muetzRSX7f",
+      "type": "spotify",
+      "artistId": "april-art"
+    },
+    {
+      "id": "la9",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/2VFxoCJQPfQauZujESPjQK",
+      "type": "spotify",
+      "artistId": "eihwar"
+    },
+    {
+      "id": "la10",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/6n5DUGtIWYMurrtVt7IdZr",
+      "type": "spotify",
+      "artistId": "elwood-stray"
+    },
+    {
+      "id": "la11",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/6wADzvUWqgYWXigndo6Mmj",
+      "type": "spotify",
+      "artistId": "ankor"
+    },
+    {
+      "id": "la12",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3zBRwsfsphAy6eNvh2bPiG",
+      "type": "spotify",
+      "artistId": "stillbirth"
+    },
+    {
+      "id": "la13",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/4YTVF2l3v9pGQz1QbUfg2q",
+      "type": "spotify",
+      "artistId": "dust-bolt"
+    },
+    {
+      "id": "la14",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/1ZR1y4fCztcaoliwAIbEAb",
+      "type": "spotify",
+      "artistId": "dodsrit"
+    },
+    {
+      "id": "la15",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/21LZjxwncsHeKlwA2XPKEd",
+      "type": "spotify",
+      "artistId": "venues"
+    },
+    {
+      "id": "la16",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/0twjYtmupRm0bI8UxhGd0S",
+      "type": "spotify",
+      "artistId": "fleshcrawl"
+    },
+    {
+      "id": "la17",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/6bz0ztmnpeofmoFksV3DqL",
+      "type": "spotify",
+      "artistId": "the-wildhearts"
+    },
+    {
+      "id": "la18",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/5w35Gt5153qhoSwR4MVtEU",
+      "type": "spotify",
+      "artistId": "hurakan"
+    },
+    {
+      "id": "la19",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/76O3cqwlJRuvMLP07lD2I2",
+      "type": "spotify",
+      "artistId": "saint-city-orchestra"
+    },
+    {
+      "id": "la20",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/49t1kAPqYOFmSz1gc5ZKjL",
+      "type": "spotify",
+      "artistId": "servant"
+    },
+    {
+      "id": "la21",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/08gKW64lS9Yfg79BZIc4PS",
+      "type": "spotify",
+      "artistId": "sworn"
+    },
+    {
+      "id": "la22",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3EnoFDhhfqaRU2usjJXJEu",
+      "type": "spotify",
+      "artistId": "fimbul-winter"
+    },
+    {
+      "id": "la23",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/2k5WPvJQocZ1nqyPjIwB1K",
+      "type": "spotify",
+      "artistId": "knife"
+    },
+    {
+      "id": "la24",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/5ZnuwxU3BQDmhQSdZO743a",
+      "type": "spotify",
+      "artistId": "ambush"
+    },
+    {
+      "id": "la25",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/2MorUzc2WoEC4CA8VKjRuK",
+      "type": "spotify",
+      "artistId": "velvet-rush"
+    },
+    {
+      "id": "la26",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/7wD8wvpCVxcQhLC9eoTGO1",
+      "type": "spotify",
+      "artistId": "seasons-in-black"
+    },
+    {
+      "id": "la27",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/4B2Iosqk1yAbGbx08My1fM",
+      "type": "spotify",
+      "artistId": "saurom"
+    },
+    {
+      "id": "la28",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/0Sa8qyZPDCC0MIsYfbL9e0",
+      "type": "spotify",
+      "artistId": "a-secret-revealed"
     }
   ],
   "artists": [
@@ -526,7 +722,7 @@
       "name": "Summer Breeze Legends & Orchestra",
       "imageUrl": "a1.jpg",
       "description": "A one-off 30th-anniversary special: an all-star ensemble backed by a 40-piece line-up of the Leipzig Philharmoniker performing career-defining metal anthems across a 2.5-hour show. Musically directed and arranged by Lord of the Lost frontman Chris Harms together with composer Corvin Bahn; the specific guest vocalists are set to be revealed in December 2026.",
-      "dayDate": null,
+      "dayDate": "2027-08-18",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -541,7 +737,7 @@
       "name": "Electric Callboy",
       "imageUrl": "a2.jpg",
       "description": "German party-metal juggernaut from Castrop-Rauxel, founded in 2010 and known as Eskimo Callboy until 2022. Blending heavy breakdowns with euphoric electronic/trance production, the band became one of the genre's biggest international crossover successes of the 2020s.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -557,7 +753,7 @@
       "name": "Edguy",
       "imageUrl": "a3.jpg",
       "description": "German melodic power metal band formed in Fulda in 1992 by then-14-year-old Tobias Sammet, Jens Ludwig, Dominik Storch and Dirk Sauer. A mainstay of the European power metal scene for over three decades, Edguy is playing only a handful of 2027 farewell shows.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -572,7 +768,7 @@
       "name": "Saltatio Mortis",
       "imageUrl": "a4.jpg",
       "description": "German medieval folk-rock band from Karlsruhe, formed in 2000 as a street-music act before becoming one of the pioneers of the German \"Mittelalter\" movement that fuses lutes and bagpipes with big rock songs. The band has landed multiple number-one albums in Germany.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -588,7 +784,7 @@
       "name": "Children of Bodom",
       "imageUrl": "a5.jpg",
       "description": "Finnish melodic death metal band from Espoo, formed in 1993 (as Inearthed until 1996) and one of Finland's best-selling metal exports. The band split in 2019 following frontman Alexi Laiho's death but reunited in 2026 for select memorial performances, including festival dates.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -603,7 +799,7 @@
       "name": "HammerFall",
       "imageUrl": "a6.jpg",
       "description": "Swedish power metal band from Gothenburg, formed in 1993 by guitarist Oscar Dronjak. Their 1997 debut Glory to the Brave helped define the modern European power metal sound, and the band still tours the album's material for anniversary shows.",
-      "dayDate": null,
+      "dayDate": "2027-08-18",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -619,7 +815,7 @@
       "name": "Halestorm",
       "imageUrl": "a7.jpg",
       "description": "American hard rock band formed near York, Pennsylvania in 1997 by siblings Lzzy and Arejay Hale. Fronted by Lzzy Hale's wide vocal range, the band won a Grammy for Best Hard Rock/Metal Performance in 2013 and has scored multiple platinum albums and top-10 rock hits.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -635,7 +831,7 @@
       "name": "Wind Rose",
       "imageUrl": "a8.jpg",
       "description": "Italian folk/power metal band from Pisa, Tuscany, formed in 2009 and celebrated for their Tolkien-inspired \"dwarven metal\" sound and the viral hit \"Diggy Diggy Hole.\" Their sixth studio album, Trollslayer, arrived in October 2024.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -650,7 +846,7 @@
       "name": "Lord of the Lost",
       "imageUrl": "a9.jpg",
       "description": "German dark rock/goth-metal band from Hamburg, founded in 2007 as a solo project by singer Chris Harms before growing into a full band. Known for theatrical live shows and a sinister blend of goth metal and industrial rock, they represented Germany at Eurovision 2023.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -666,7 +862,7 @@
       "name": "Eluveitie",
       "imageUrl": "a10.jpg",
       "description": "Swiss folk metal band from Winterthur, founded in 2002 by Chrigel Glanzmann. Eluveitie weave hurdy-gurdy, flute and bagpipes into a melodic death metal base, with lyrics partly sung in the extinct Gaulish language, and broke through internationally with 2008's Slania.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -682,7 +878,7 @@
       "name": "H-Blockx",
       "imageUrl": "a11.jpg",
       "description": "German crossover pioneers formed in Münster in 1991, mixing metal, alternative rock and rap. Their 1994 debut Time to Move produced several Top 40 hits and an MTV Europe Music Award nomination, and the band remains a fixture of the German rock/metal scene.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -699,7 +895,7 @@
       "name": "Swiss + Die Andern",
       "imageUrl": "a12.jpg",
       "description": "Hamburg-based German band led by rapper Swiss, fusing punk, crossover and hip-hop into leftist, socio-political lyrics delivered with nervy energy. Albums like Große Freiheit and the chart-topping Erstmal zu Penny have made them a fixture of the German punk/crossover scene.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -716,7 +912,7 @@
       "name": "Clawfinger",
       "imageUrl": "a13.jpg",
       "description": "Swedish rap metal pioneers formed in Stockholm in 1989, breaking through internationally in 1993 with the debut album Deaf Dumb Blind. Regarded as one of the genre's earliest and most influential acts, Clawfinger have sold over 1.5 million records worldwide.",
-      "dayDate": null,
+      "dayDate": "2027-08-18",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -732,7 +928,7 @@
       "name": "Kataklysm",
       "imageUrl": "a14.jpg",
       "description": "Canadian death metal band from Montreal, formed in 1991 and known for a fast, technical style dubbed \"Northern Hyperblast.\" With fifteen studio albums and a Juno Award for Best Heavy Metal Album, Kataklysm are festival regulars famed for their intense live shows.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -747,7 +943,7 @@
       "name": "Mono Inc.",
       "imageUrl": "a15.jpg",
       "description": "German dark rock band formed in Hamburg in 2000 by Miky Mono, Carl Fornia and Martin Engler. Known for a danceable mix of catchy hooks and driving rock beats, the band has landed several number-one albums on the German charts.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -763,7 +959,7 @@
       "name": "Warkings",
       "imageUrl": "a16.jpg",
       "description": "Austrian/German power metal band formed in 2018 by Serenity vocalist Georg Neuhauser. Members perform masked under warrior pseudonyms across historical eras, and their concept albums like Armageddon (2025) turn European history into bombastic power metal storytelling.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -778,7 +974,7 @@
       "name": "Dark Funeral",
       "imageUrl": "a17.jpg",
       "description": "Swedish black metal band from Stockholm, founded in 1993 by guitarists Blackmoon and Lord Ahriman during the genre's second wave. Known for uncompromising Satanic/anti-Christian themes across seven full-length albums, Dark Funeral remain one of the scene's most prominent acts.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -793,7 +989,7 @@
       "name": "Gloryhammer",
       "imageUrl": "a18.jpg",
       "description": "Anglo-Swiss symphonic power metal band founded in 2009 by Alestorm's Christopher Bowes. Gloryhammer's absurdly theatrical fantasy concept, chronicling the battle for the Kingdom of Fife against sorcerer Zargothrax, affectionately exaggerates every trope of the power metal genre.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -808,7 +1004,7 @@
       "name": "Finntroll",
       "imageUrl": "a19.jpg",
       "description": "Finnish folk metal band from Helsinki, founded in 1997 and known for fusing black metal with the Finnish dance style humppa. Their lyrics are mostly sung in Swedish, and the band celebrates its 30th anniversary in 2027.",
-      "dayDate": null,
+      "dayDate": "2027-08-18",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -824,7 +1020,7 @@
       "name": "Atreyu",
       "imageUrl": "a20.jpg",
       "description": "American metalcore band from Orange County, California, formed in 1998 and named after a character from The Neverending Story. Atreyu helped define mainstream 2000s metalcore with albums like Suicide Notes and Butterfly Kisses and continue touring behind 2023's The Beautiful Dark of Life.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -839,7 +1035,7 @@
       "name": "Shadow of Intent",
       "imageUrl": "a21.jpg",
       "description": "American deathcore band founded in 2013 in Hartford, Connecticut, by vocalist Ben Duerr and guitarist Chris Wiseman. Named after a starship from the Halo video game series, the band blends symphonic elements and black metal influences into brutal, technical deathcore.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -855,7 +1051,7 @@
       "name": "Emil Bulls",
       "imageUrl": "a22.jpg",
       "description": "German rock band formed in Munich in 1995, blending hard rock, alternative metal, nu metal and post-hardcore. Fronted by Christoph von Freydorf, Emil Bulls have built a devoted following through relentless touring across Germany's rock and metal festival circuit.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -872,7 +1068,7 @@
       "name": "Equilibrium",
       "imageUrl": "a23.jpg",
       "description": "German folk/pagan metal band from Bavaria, formed in 2001, blending Viking metal, symphonic black metal and traditional Germanic melodies, with a more modern metalcore edge on recent releases. Their anthemic sound and mythological lyrical themes have made them a long-running festival favorite.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -888,7 +1084,7 @@
       "name": "John Bush",
       "imageUrl": "a24.jpg",
       "description": "American vocalist, best known as frontman of Los Angeles heavy metal band Armored Saint and as Anthrax's singer from 1992 to 2005 (and briefly 2009-2010). This show revisits the Anthrax catalogue from his era — Sound of White Noise, Stomp 442, Volume 8: The Threat Is Real and We've Come for You All — with a dedicated backing band.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -904,7 +1100,7 @@
       "name": "Carnifex",
       "imageUrl": "a25.jpg",
       "description": "American deathcore band formed in 2005 near San Diego, California, regarded as one of the genre's most brutal and influential acts. Across nine studio albums for labels including Nuclear Blast and Sumerian, Carnifex have built a reputation for relentless, punishing live shows.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -919,7 +1115,7 @@
       "name": "The Browning",
       "imageUrl": "a26.jpg",
       "description": "American electronicore band from Kansas City, Missouri, formed in 2005 by Jonny McBee. The Browning blend deathcore and metalcore riffs with dubstep, hardstyle and trance influences into a self-described \"rave metal\" sound across six studio albums.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -935,7 +1131,7 @@
       "name": "Gaerea",
       "imageUrl": "a27.jpg",
       "description": "Masked Portuguese black metal band from Porto, formed in 2016, whose members perform under concealed, anonymous identities built around a ritualistic sigil. Signed to Season of Mist since 2020's Limbo, Gaerea have become one of extreme metal's most acclaimed acts of the past decade.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -951,7 +1147,7 @@
       "name": "Long Distance Calling",
       "imageUrl": "a28.jpg",
       "description": "German instrumental post-rock/post-metal band from Münster, formed in 2006 after an unsuccessful search for a vocalist led them to focus on extended, atmospheric instrumentals. Since their 2007 debut Satellite Bay, they've become one of Germany's flagship acts in the genre.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -967,7 +1163,7 @@
       "name": "Make Them Suffer",
       "imageUrl": "a29.jpg",
       "description": "Australian metalcore band from Perth, formed in 2008 and propelled to international festival stages by their 2012 debut Neverbloom. Make Them Suffer fuse death metal, metalcore and symphonic elements into dynamic shifts between brutal heaviness and melodic passages.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -984,7 +1180,7 @@
       "name": "Mittel Alta",
       "imageUrl": "a30.jpg",
       "description": "German duo blending medieval folk melodies with modern hip-hop beats, a self-created style dubbed \"Mittelalter-Rap.\" Known for crude, self-deprecating humor and a rowdy, drinking-song spirit, the project pairs metal and folk fans' sensibilities with rap delivery for a tongue-in-cheek take on medieval music.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1000,7 +1196,7 @@
       "name": "Any Given Day",
       "imageUrl": "a31.jpg",
       "description": "German metalcore band formed in Gelsenkirchen in 2012 by singer Dennis Diehl. Since their 2014 debut album My Longest Way Home, Any Given Day have become known for high-energy live shows and a consistently crowd-pleasing presence on the German metalcore circuit.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1015,7 +1211,7 @@
       "name": "Gutalax",
       "imageUrl": "a32.jpg",
       "description": "Czech goregrind band from Křemže, formed in 2009 and named after the laxative Guttalax. Gutalax describe their sound as \"gore 'n' roll\" — a mix of goregrind, groove metal and pornogrind — and are infamous for toilet-themed live shows complete with flying toilet paper and crowd-surfed portable toilets.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1030,7 +1226,7 @@
       "name": "Blue Medusa",
       "imageUrl": "a33.jpg",
       "description": "Los Angeles-based heavy metal band founded in 2026 by Canadian vocalist Alissa White-Gluz following her departure from Arch Enemy. Blue Medusa deliver dark, technically sophisticated metal built on devastating riffs, blazing guitar solos and crafted melodies.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1047,7 +1243,7 @@
       "name": "Insomnium",
       "imageUrl": "a34.jpg",
       "description": "Finnish melodic death metal band from Joensuu, formed in 1997. Insomnium's music is defined by dark, sorrowful atmospheres and nature-themed lyrics, incorporating progressive and doom metal elements across a discography that made them one of the genre's most respected acts.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1062,7 +1258,7 @@
       "name": "Combichrist",
       "imageUrl": "a35.jpg",
       "description": "American industrial/aggrotech project founded in 2003 by Norwegian musician Andy LaPlegua, previously of futurepop band Icon of Coil. Combichrist fuse EBM, metal and industrial into an aggressive yet danceable sound that has made them a staple of the industrial and goth scenes.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1078,7 +1274,7 @@
       "name": "Peeling Flesh",
       "imageUrl": "a36.jpg",
       "description": "American slam death metal band from Oklahoma, formed in 2021 by former members of deathcore act Strangled. Peeling Flesh call their style \"Slamming Gangster Groove,\" fusing brutal slam death metal with hardcore roots, hip-hop samples and groove-laden rhythms.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1094,7 +1290,7 @@
       "name": "Anaal Nathrakh",
       "imageUrl": "a37.jpg",
       "description": "British extreme metal duo from Birmingham, formed in 1999 by Mick Kenney and Dave Hunt. Their name comes from the Excalibur incantation \"serpent's breath,\" and their sound fuses black metal, grindcore, industrial and death metal into some of extreme metal's most uncompromising records.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1111,7 +1307,7 @@
       "name": "Fleshgod Apocalypse",
       "imageUrl": "a38.jpg",
       "description": "Italian symphonic death metal band from Rome, formed in 2007 by Francesco Paoli, formerly of Hour of Penance. Fleshgod Apocalypse are known for bombastic orchestral arrangements layered over technical death metal, with live shows that push the intensity of their recorded material even further.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1126,7 +1322,7 @@
       "name": "Primal Fear",
       "imageUrl": "a39.jpg",
       "description": "German power/speed metal band founded in 1997 by vocalist Ralf Scheepers and bassist Mat Sinner, after Scheepers narrowly missed out on fronting Judas Priest. Primal Fear celebrate \"30 Years of Metal\" in 2027, drawing on a discography of hard-hitting, Priest-influenced anthems.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1142,7 +1338,7 @@
       "name": "Nasty",
       "imageUrl": "a40.jpg",
       "description": "Belgian beatdown hardcore band from Kelmis, formed in 2004 by former members of Van Damme. Nasty are known for aggressive, mosh-pit-driving live shows firmly rooted in the modern European beatdown hardcore scene.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1157,7 +1353,7 @@
       "name": "Burning Witches",
       "imageUrl": "a41.jpg",
       "description": "Swiss all-female heavy/power metal band formed in Brugg in 2015 by guitarist Romana Kalkuhl. Since their acclaimed 2017 self-titled debut, Burning Witches have become one of the most prominent bands in the Swiss metal scene, blending traditional heavy metal with thrash-edged energy.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1173,7 +1369,7 @@
       "name": "Kupfergold",
       "imageUrl": "a42.jpg",
       "description": "German folk-rock duo founded by Bonnie Banks and Eric Rhymes, performing together since 2010 and formally established as a band in 2018. Kupfergold mix medieval, maritime and folk-pop sounds into what they call \"Asi-Folk,\" built around party anthems, drinking songs and captivating ballads.",
-      "dayDate": null,
+      "dayDate": "2027-08-18",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1189,7 +1385,7 @@
       "name": "End of Green",
       "imageUrl": "a43.jpg",
       "description": "German goth/melodic rock band from Stuttgart, formed in 1992 and debuting in 1996 with Infinity on Nuclear Blast. Describing their style as \"Depressed Subcore,\" End of Green have become one of the most frequent performers in Summer Breeze's history.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1205,7 +1401,7 @@
       "name": "Wolfheart",
       "imageUrl": "a44.jpg",
       "description": "Finnish melodic death metal project from Lahti, launched in 2013 by prolific musician Tuomas Saukkonen after closing his previous bands. Wolfheart grew into a full band the following year and have released seven studio albums of highly melodic, wintry death metal.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1220,7 +1416,7 @@
       "name": "Legion of the Damned",
       "imageUrl": "a45.jpg",
       "description": "Dutch thrash/death metal band from Limburg, evolving out of black metal act Occult before renaming to Legion of the Damned in 2006. Known for uncompromising, high-speed material and relentless touring alongside acts like Cannibal Corpse and Kataklysm.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1236,7 +1432,7 @@
       "name": "Ellende",
       "imageUrl": "a46.jpg",
       "description": "Ellende is an Austrian atmospheric black metal project founded in Graz in 2011 by multi-instrumentalist L.G. as a solo studio project, later expanded into a live act. The project's melancholic, introspective sound incorporates classical instrumentation such as strings and piano alongside its post-black metal atmosphere.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1250,7 +1446,7 @@
       "name": "Angelus Apatrida",
       "imageUrl": "a47.jpg",
       "description": "Spanish thrash metal band from Albacete, formed in 2000 and settling into thrash by 2002 under guitarist Guillermo Izquierdo. Angelus Apatrida broke through with Century Media Records in 2009 and have since topped the Spanish album charts, ahead of acts like Foo Fighters.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1265,7 +1461,7 @@
       "name": "Abbie Falls",
       "imageUrl": "a48.jpg",
       "description": "Czech metalcore band from Prague, formed in September 2015. Known for heavy riffs and intense breakdowns, Abbie Falls built a growing fanbase through EPs like No One's Above, No One's Below and Hell is Other People.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1281,7 +1477,7 @@
       "name": "Samurai Pizza Cats",
       "imageUrl": "a49.jpg",
       "description": "German metalcore band from Castrop-Rauxel, formed in 2021 by Electric Callboy's Daniel Haniß together with Sebastian Fischer and Stefan Buchwald (both ex-Fall of Gaia). The band call their trance-infused metalcore sound \"Catcore from Castrop.\"",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1297,7 +1493,7 @@
       "name": "Necrotted",
       "imageUrl": "a50.jpg",
       "description": "German death metal/deathcore band from Abtsgmünd, formed in 2008. Necrotted have built a reputation for brutal, high-energy stage shows across European stages alongside consistent studio output, including the album We Are the Gods That Tear Ourselves Apart.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1313,7 +1509,7 @@
       "name": "Left to Suffer",
       "imageUrl": "a51.jpg",
       "description": "American deathcore band from Atlanta, Georgia, formed in 2019. Often described as nu-deathcore, Left to Suffer combine the genre's brutality with catchy hooks and atmospheric electronic elements across albums including A Year of Suffering and Leap of Death.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1329,7 +1525,7 @@
       "name": "Evil Invaders",
       "imageUrl": "a52.jpg",
       "description": "Belgian speed/thrash metal band from Leopoldsburg, formed in 2007 by Johannes \"Joe\" Van Audenhove and named after a Razor song. Since their 2015 debut Pulses of Pleasure on Napalm Records, Evil Invaders have gained a strong reputation on the European thrash circuit.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1345,7 +1541,7 @@
       "name": "Hiraes",
       "imageUrl": "a53.jpg",
       "description": "German melodic death metal band from Osnabrück, formed in 2020 by former members of Dawn of Disease together with vocalist Britta Görtz (ex-Critical Mess). The band's name comes from the Welsh word \"hiraeth,\" meaning longing for a place or time that never was.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1360,7 +1556,7 @@
       "name": "Lavina",
       "imageUrl": "a54.jpg",
       "description": "Serbian progressive/alternative metal band from Niš, formed in 2020 and known for balancing heaviness with emotional, melodic passages. Lavina were announced as Serbia's entry for the 2026 Eurovision Song Contest, raising their international profile considerably.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1376,7 +1572,7 @@
       "name": "Asenblut",
       "imageUrl": "a55.jpg",
       "description": "German pagan black/thrash metal band from Göttingen, formed in 2006 and regarded as an early force in the German folk/pagan metal scene. Their name combines \"Asen\" (Aesir) and \"Blut\" (blood), reflecting the Norse-mythology themes that run through their work.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1391,7 +1587,7 @@
       "name": "Accvsed",
       "imageUrl": "a56.jpg",
       "description": "German metalcore band from Wiesbaden, founded in 2021. Accvsed gained rapid traction in the European metalcore scene following their 2023 debut EP House of Doubt and 2024 signing to Arising Empire, releasing their debut album Dealers of Doom in 2025.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1406,7 +1602,7 @@
       "name": "Spitting Glass",
       "imageUrl": "a57.jpg",
       "description": "British deathcore/metalcore band featuring experienced musicians from established acts, including guitarist David Ball of Sleep Token's live line-up. Spitting Glass made a high-profile early appearance on the 2026 Download Festival bill and deliver a modern take on classic deathcore.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1422,7 +1618,7 @@
       "name": "Ahab",
       "imageUrl": "a58.jpg",
       "description": "German doom/sludge metal band founded in 2004 by members of Midnattsol and Penetralia, named after Captain Ahab of Moby-Dick. Ahab coined the term \"Nautik Funeral Doom\" for their crushingly slow, nautically-themed sound, with lyrics that often quote Melville's novel directly.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1438,7 +1634,7 @@
       "name": "Sunborn",
       "imageUrl": "a59.jpg",
       "description": "French alternative/nu metal band from Montpellier, combining modern metal elements with alternative rock, electronic soundscapes and hooks that border on pop. Summer Breeze 2027 marks the band's debut at the festival.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1454,7 +1650,7 @@
       "name": "The Night Eternal",
       "imageUrl": "a60.jpg",
       "description": "German heavy metal band from Essen, formed in 2018 and playing a dark, old-school heavy metal style comparable to acts like Tribulation and In Solitude. Their most recent album, Cold Velvet, continued the band's occult-tinged, atmospheric approach.",
-      "dayDate": null,
+      "dayDate": "2027-08-20",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1469,7 +1665,7 @@
       "name": "Defiance HC",
       "imageUrl": "a61.jpg",
       "description": "German hardcore punk band from Stuttgart, active since July 2024 and started by friends Robin Khorrami, Sabrina Chaparro and Marlene Feller before drummer Daniel Knöpfler completed the line-up. Defiance HC are known for direct, aggressive messaging and high-energy shows.",
-      "dayDate": null,
+      "dayDate": "2027-08-19",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1487,7 +1683,7 @@
       "dayDate": null,
       "startTime": null,
       "endTime": null,
-      "annotation": null,
+      "annotation": "No longer listed in the official line-up.",
       "genres": [
         "Black Metal",
         "Sludge Metal"
@@ -1500,7 +1696,7 @@
       "name": "Capacopter",
       "imageUrl": "a63.jpg",
       "description": "German stoner rock band from Mannheim/Frankfurt, formed in 2021 and delivering heavy riffs, fuzz and hard-hitting grooves rooted in 1970s rock. Their self-titled debut album reached number two on the Doom Charts after its January 2026 release.",
-      "dayDate": null,
+      "dayDate": "2027-08-21",
       "startTime": null,
       "endTime": null,
       "annotation": null,
@@ -1509,6 +1705,451 @@
       ],
       "country": "de",
       "globalId": "capacopter"
+    },
+    {
+      "id": "architects",
+      "name": "Architects",
+      "imageUrl": "a64.jpg",
+      "description": "British metalcore band from Brighton, formed in 2004 by twin brothers Dan and Tom Searle, with Sam Carter on vocals since 2007's Ruin. One of the genre's biggest acts, they topped the UK albums chart with For Those That Wish to Exist (2021) and released The Sky, the Earth & All Between in 2025.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Metalcore"
+      ],
+      "country": "gb",
+      "globalId": "architects"
+    },
+    {
+      "id": "malevolence",
+      "name": "Malevolence",
+      "imageUrl": "a65.jpg",
+      "description": "Heavy hardcore and groove metal band from Sheffield, England, formed in 2010. Known for crushing riffs paired with catchy guitar melodies, Malevolence are signed to Nuclear Blast Records.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Metalcore",
+        "Hardcore"
+      ],
+      "country": "gb",
+      "globalId": "malevolence"
+    },
+    {
+      "id": "caliban",
+      "name": "Caliban",
+      "imageUrl": "a66.jpg",
+      "description": "Metalcore band from Essen, Germany, formed in 1997 and one of the pioneers of the genre in Europe. Signed to Century Media Records, Caliban celebrate their 30th anniversary in 2027.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Metalcore"
+      ],
+      "country": "de",
+      "globalId": "caliban"
+    },
+    {
+      "id": "nile",
+      "name": "Nile",
+      "imageUrl": "a67.jpg",
+      "description": "Brutal technical death metal band from Greenville, South Carolina, formed in 1993. Nile are known for their lyrical and musical fascination with ancient Egyptian history and mythology, and are signed to Napalm Records.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Technical Death Metal"
+      ],
+      "country": "us",
+      "globalId": "nile"
+    },
+    {
+      "id": "infected-rain",
+      "name": "Infected Rain",
+      "imageUrl": "a68.jpg",
+      "description": "Modern metal band from Chișinău, Moldova, formed in 2008 around vocalist Lena Scissorhands. Signed to Napalm Records, they have built a large international following through relentless touring and albums such as Endorphin (2019), Ecdysis (2022) and Time (2024).",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Metalcore",
+        "Modern Metal"
+      ],
+      "country": "md",
+      "globalId": "infected-rain"
+    },
+    {
+      "id": "heavysaurus",
+      "name": "Heavysaurus",
+      "imageUrl": "a69.jpg",
+      "description": "Heavysaurus is a German heavy metal band created specifically for children, with members performing in elaborate dinosaur costumes. Formed in the 2010s, the project introduces young fans to metal music through kid-friendly lyrics, playful themes, and accessible riffs, making heavy music approachable and fun for families.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Children",
+        "Heavy Metal"
+      ],
+      "country": "de",
+      "globalId": "heavysaurus"
+    },
+    {
+      "id": "brand-of-sacrifice",
+      "name": "Brand of Sacrifice",
+      "imageUrl": "a70.jpg",
+      "description": "Deathcore band from Toronto, Canada, formed in 2018 and heavily inspired by Kentaro Miura's manga Berserk, from which they take their name. Their cinematic, brutal sound has made albums such as God Hand (2019) and Lifeblood (2021) favourites of the modern deathcore scene.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Deathcore"
+      ],
+      "country": "ca",
+      "globalId": "brand-of-sacrifice"
+    },
+    {
+      "id": "april-art",
+      "name": "April Art",
+      "imageUrl": "a71.jpg",
+      "description": "Alternative rock and metal band from Gießen, Germany, formed in 2014 and fronted by singer Lisa-Marie Watz. Their energetic sound blends heavy guitars with electronic and hip-hop influences, heard on albums such as Rise & Fall (2019) and Rodeo (2024).",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Alternative Metal",
+        "Modern Rock"
+      ],
+      "country": "de",
+      "globalId": "april-art"
+    },
+    {
+      "id": "eihwar",
+      "name": "Eihwar",
+      "imageUrl": "a72.jpg",
+      "description": "French duo formed in 2023 by vocalist Asrunn and multi-instrumentalist Mark, playing what they call Viking war trance: Nordic folk and shamanic drums fused with pulsating electronic beats. Signed to Season of Mist, they rose quickly through viral online videos and a support slot with The HU.",
+      "dayDate": "2027-08-18",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Viking Folk",
+        "Electronic"
+      ],
+      "country": "fr",
+      "globalId": "eihwar"
+    },
+    {
+      "id": "elwood-stray",
+      "name": "Elwood Stray",
+      "imageUrl": "a73.jpg",
+      "description": "Modern post-hardcore and metalcore band from Essen, Germany, formed in 2016. Signed to Out of Line Music in 2022, they released their debut album Gone With the Flow in 2023, followed by Descending in 2026.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Post-Hardcore",
+        "Metalcore"
+      ],
+      "country": "de",
+      "globalId": "elwood-stray"
+    },
+    {
+      "id": "ankor",
+      "name": "Ankor",
+      "imageUrl": "a74.jpg",
+      "description": "Band from Tarragona, Catalonia, formed in 2003. Starting out in heavy and power metal, Ankor evolved into a modern alternative metal act with metalcore influences and built a growing international fan base through extensive touring; they are signed to UNFD.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Alternative Metal",
+        "Metalcore"
+      ],
+      "country": "es",
+      "globalId": "ankor"
+    },
+    {
+      "id": "stillbirth",
+      "name": "Stillbirth",
+      "imageUrl": "a75.jpg",
+      "description": "Brutal death metal and deathcore band from Hagen, North Rhine-Westphalia, formed in 1999. Known for their tongue-in-cheek beach and surf image, Stillbirth deliver slamming beatdowns, pig squeals and blast beats, and are signed to Reigning Phoenix Music.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Brutal Death Metal",
+        "Slam"
+      ],
+      "country": "de",
+      "globalId": "stillbirth"
+    },
+    {
+      "id": "dust-bolt",
+      "name": "Dust Bolt",
+      "imageUrl": "a76.jpg",
+      "description": "Thrash metal band from Landsberg am Lech, Bavaria, formed in 2007. Dust Bolt are known for energetic, high-speed live shows and are among the leading acts of Germany's younger thrash generation.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Thrash Metal"
+      ],
+      "country": "de",
+      "globalId": "dust-bolt"
+    },
+    {
+      "id": "dodsrit",
+      "name": "Dödsrit",
+      "imageUrl": "a77.jpg",
+      "description": "Dödsrit are a black metal and crust band formed in 2017 by Christoffer Öster, based between Borlänge, Sweden and Amsterdam, Netherlands. The band blends atmospheric black metal with the rawness of d-beat crust punk, with lyrics addressing social and political themes.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Black Crust"
+      ],
+      "country": "se",
+      "globalId": "dodsrit"
+    },
+    {
+      "id": "venues",
+      "name": "Venues",
+      "imageUrl": "a78.jpg",
+      "description": "Post-hardcore band from Stuttgart, Germany, originally formed as Break Down a Venue and renamed Venues in 2017. Combining female and male vocals with heavy riffs and catchy hooks, they released Aspire (2018), Solace (2021) and Transience (2024) via Arising Empire.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Post-Hardcore",
+        "Metalcore"
+      ],
+      "country": "de",
+      "globalId": "venues"
+    },
+    {
+      "id": "fleshcrawl",
+      "name": "Fleshcrawl",
+      "imageUrl": "a79.jpg",
+      "description": "Death metal band from Illertissen, Bavaria, formed in 1991. One of Germany's longest-running old-school death metal acts, Fleshcrawl are devoted to the Swedish-style sound, as heard on their 2000 album As Blood Rains from the Sky... We Walk the Path of Endless Fire.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "country": "de",
+      "globalId": "fleshcrawl"
+    },
+    {
+      "id": "the-wildhearts",
+      "name": "The Wildhearts",
+      "imageUrl": "a80.jpg",
+      "description": "Rock band from Newcastle upon Tyne, England, formed in 1989 by singer and guitarist Ginger after his exit from the Quireboys. Blending hard rock riffs with punk energy and power-pop melodies, they broke through with their 1993 debut Earth vs the Wildhearts; Ginger remains the band's only constant member.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Hard Rock"
+      ],
+      "country": "gb",
+      "globalId": "the-wildhearts"
+    },
+    {
+      "id": "hurakan",
+      "name": "Hurakan",
+      "imageUrl": "a81.jpg",
+      "description": "Deathcore band from Amiens, France, formed in 2015. Hurakan combine brutal deathcore with heavy slam influences and technical riffing, and are signed to Lacerated Enemy Records.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Deathcore",
+        "Slam"
+      ],
+      "country": "fr",
+      "globalId": "hurakan"
+    },
+    {
+      "id": "saint-city-orchestra",
+      "name": "Saint City Orchestra",
+      "imageUrl": "a82.jpg",
+      "description": "Irish folk punk band from St. Gallen, Switzerland. Starting out with covers before writing their own songs, they released a self-titled EP in 2017 and the album Chaos in 2018, and have played hundreds of high-energy party shows across Europe.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Folk Punk"
+      ],
+      "country": "ch",
+      "globalId": "saint-city-orchestra"
+    },
+    {
+      "id": "servant",
+      "name": "Servant",
+      "imageUrl": "a83.jpg",
+      "description": "Servant is a German black metal band from Münden, Lower Saxony, formed in 2021 and signed to AOP Records. Delivering richly melodic black metal rooted in the 1990s second wave with post-black metal touches, the band has released several acclaimed albums including Death Devil Magick and Lux Ex Inferis.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "country": "de",
+      "globalId": "servant"
+    },
+    {
+      "id": "sworn",
+      "name": "Sworn",
+      "imageUrl": "a84.jpg",
+      "description": "Melodic black metal band from Bergen, Norway, formed in 2005. Over several albums Sworn have refined a style that pairs icy tremolo riffing with strong melodies and an epic, atmospheric sense of arrangement.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Melodic Black Metal"
+      ],
+      "country": "no",
+      "globalId": "sworn"
+    },
+    {
+      "id": "fimbul-winter",
+      "name": "Fimbul Winter",
+      "imageUrl": "a85.jpg",
+      "description": "Swedish melodic death metal band whose members carry extensive experience from acts connected to Amon Amarth. A recent formation, they debuted with the EP What Once Was in September 2025.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Melodic Death Metal"
+      ],
+      "country": "se",
+      "globalId": "fimbul-winter"
+    },
+    {
+      "id": "knife",
+      "name": "Knife",
+      "imageUrl": "a86.jpg",
+      "description": "Blackened speed metal and punk band from Marburg, Hesse, formed in 2019. Straddling raw heavy metal, black metal and punk, Knife are known for explosive live shows and are signed to Napalm Records.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Speed Metal",
+        "Black Metal"
+      ],
+      "country": "de",
+      "globalId": "knife"
+    },
+    {
+      "id": "ambush",
+      "name": "Ambush",
+      "imageUrl": "a87.jpg",
+      "description": "Traditional heavy metal band from Växjö, Sweden, formed in 2013. Ambush play classic, riff-driven heavy metal with soaring vocals in the vein of the 1980s greats, and are signed to Napalm Records.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Heavy Metal"
+      ],
+      "country": "se",
+      "globalId": "ambush"
+    },
+    {
+      "id": "velvet-rush",
+      "name": "Velvet Rush",
+      "imageUrl": "a88.jpg",
+      "description": "Female-fronted hard rock band from Hamburg, Germany, led by singer Sandra Lian. Rooted in 1970s rock with psychedelic touches, they released their debut album Trail of Gold in 2025; a second album, Black Storm, is announced for 2027 on Frontiers Music.",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Hard Rock"
+      ],
+      "country": "de",
+      "globalId": "velvet-rush"
+    },
+    {
+      "id": "seasons-in-black",
+      "name": "Seasons in Black",
+      "imageUrl": "a89.jpg",
+      "description": "Extreme metal band from Neukirchen beim Heiligen Blut, Bavaria, formed in 1996. Mixing black, death and doom metal, Seasons in Black released Deadtime Stories (2005), The Swansong Diearies (2013) and Anthropocene (2025).",
+      "dayDate": "2027-08-20",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Black Metal",
+        "Death Metal"
+      ],
+      "country": "de",
+      "globalId": "seasons-in-black"
+    },
+    {
+      "id": "saurom",
+      "name": "Saurom",
+      "imageUrl": "a90.jpg",
+      "description": "Folk metal band from San Fernando, Andalusia, formed in 1996. Blending Celtic, traditional and medieval influences with metal, Saurom are among the best-known folk metal acts in Spain and Latin America.",
+      "dayDate": "2027-08-21",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Folk Metal",
+        "Power Metal"
+      ],
+      "country": "es",
+      "globalId": "saurom"
+    },
+    {
+      "id": "a-secret-revealed",
+      "name": "A Secret Revealed",
+      "imageUrl": "a91.jpg",
+      "description": "Post-metal band from Würzburg, Germany, formed in 2012. Having started out in post-hardcore, A Secret Revealed now blend dark, death metal-tinged passages with bittersweet melodic post-metal, and are signed to Lifeforce Records.",
+      "dayDate": "2027-08-19",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Post-Metal"
+      ],
+      "country": "de",
+      "globalId": "a-secret-revealed"
+    },
+    {
+      "id": "blasmusik-illenschwang",
+      "name": "Blasmusik Illenschwang",
+      "imageUrl": "a92.jpg",
+      "description": "Blasmusik Illenschwang is a traditional Bavarian brass band from Wittelshofen known for an unexpected twist: performing heavy metal and rock anthems in classic oompah brass-band arrangements. The novelty act has won over metal audiences with its tongue-in-cheek reinterpretations of genre staples on tuba, trumpet and clarinet.",
+      "dayDate": "2027-08-18",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "country": "de",
+      "globalId": "blasmusik-illenschwang"
     }
   ],
   "translations": [
@@ -1761,11 +2402,128 @@
         },
         {
           "id": "regarde-les-hommes-tomber",
-          "description": "Französische Black-Metal-Band aus Nantes, gegründet 2011 und benannt nach einem Film von Jacques Audiard aus dem Jahr 1994. Regarde Les Hommes Tomber traten 2013 mit ihrem selbstbetitelten Debütalbum bei Les Acteurs de l'Ombre Productions hervor und verbinden atmosphärischen Black Metal mit Sludge und Death Metal zu einem düsteren, von religiösen Schriften inspirierten Universum."
+          "description": "Französische Black-Metal-Band aus Nantes, gegründet 2011 und benannt nach einem Film von Jacques Audiard aus dem Jahr 1994. Regarde Les Hommes Tomber traten 2013 mit ihrem selbstbetitelten Debütalbum bei Les Acteurs de l'Ombre Productions hervor und verbinden atmosphärischen Black Metal mit Sludge und Death Metal zu einem düsteren, von religiösen Schriften inspirierten Universum.",
+          "annotation": "Nicht mehr im offiziellen Line-up aufgeführt."
         },
         {
           "id": "capacopter",
           "description": "Deutsche Stoner-Rock-Band aus Mannheim/Frankfurt, gegründet 2021 und mit schweren Riffs, Fuzz und wuchtigen Grooves in den 1970er-Rock-Wurzeln verankert. Ihr selbstbetiteltes Debütalbum erreichte nach der Veröffentlichung im Januar 2026 Platz zwei der Doom Charts."
+        },
+        {
+          "id": "architects",
+          "description": "Britische Metalcore-Band aus Brighton, 2004 von den Zwillingsbrüdern Dan und Tom Searle gegründet; Sam Carter singt seit dem Album Ruin von 2007. Als einer der größten Acts des Genres erreichten sie mit For Those That Wish to Exist (2021) Platz eins der britischen Albumcharts und veröffentlichten 2025 The Sky, the Earth & All Between."
+        },
+        {
+          "id": "malevolence",
+          "description": "Heavy-Hardcore- und Groove-Metal-Band aus Sheffield, England, gegründet 2010. Bekannt für erdrückende Riffs gepaart mit eingängigen Gitarrenmelodien; Malevolence stehen bei Nuclear Blast Records unter Vertrag."
+        },
+        {
+          "id": "caliban",
+          "description": "Metalcore-Band aus Essen, gegründet 1997 und einer der Wegbereiter des Genres in Europa. Caliban stehen bei Century Media Records unter Vertrag und feiern 2027 ihr 30-jähriges Bestehen."
+        },
+        {
+          "id": "nile",
+          "description": "Brutale Technical-Death-Metal-Band aus Greenville, South Carolina, gegründet 1993. Nile sind für ihre textliche und musikalische Faszination für die Geschichte und Mythologie des alten Ägypten bekannt und stehen bei Napalm Records unter Vertrag."
+        },
+        {
+          "id": "infected-rain",
+          "description": "Modern-Metal-Band aus Chișinău, Moldau, 2008 rund um Sängerin Lena Scissorhands gegründet. Die bei Napalm Records unter Vertrag stehende Band hat sich durch unermüdliches Touren und Alben wie Endorphin (2019), Ecdysis (2022) und Time (2024) eine große internationale Fangemeinde erspielt."
+        },
+        {
+          "id": "heavysaurus",
+          "description": "Heavysaurus ist eine deutsche Heavy-Metal-Band speziell für Kinder, deren Mitglieder in aufwendigen Dinosaurierkostümen auftreten. Das in den 2010er-Jahren gegründete Projekt bringt jungen Fans mit kindgerechten Texten, verspielten Themen und eingängigen Riffs die Metal-Musik näher und macht harte Musik für Familien zugänglich und unterhaltsam."
+        },
+        {
+          "id": "brand-of-sacrifice",
+          "description": "Deathcore-Band aus Toronto, Kanada, gegründet 2018 und stark vom Manga Berserk von Kentaro Miura inspiriert, dem sie auch ihren Namen entlehnt. Ihr cineastischer, brutaler Sound machte Alben wie God Hand (2019) und Lifeblood (2021) zu Favoriten der modernen Deathcore-Szene."
+        },
+        {
+          "id": "april-art",
+          "description": "Alternative-Rock- und Metal-Band aus Gießen, 2014 gegründet, mit Frontfrau Lisa-Marie Watz. Ihr energiegeladener Sound verbindet harte Gitarren mit elektronischen und Hip-Hop-Einflüssen, zu hören auf Alben wie Rise & Fall (2019) und Rodeo (2024)."
+        },
+        {
+          "id": "eihwar",
+          "description": "Französisches Duo, 2023 von Sängerin Asrunn und Multiinstrumentalist Mark gegründet, das sogenannten Viking War Trance spielt: nordischen Folk und schamanische Trommeln verschmolzen mit pulsierenden elektronischen Beats. Bei Season of Mist unter Vertrag, stieg das Duo durch virale Online-Videos und eine Support-Tour mit The HU schnell auf."
+        },
+        {
+          "id": "elwood-stray",
+          "description": "Moderne Post-Hardcore- und Metalcore-Band aus Essen, gegründet 2016. 2022 bei Out of Line Music unter Vertrag genommen, veröffentlichten sie 2023 ihr Debütalbum Gone With the Flow, 2026 folgte Descending."
+        },
+        {
+          "id": "ankor",
+          "description": "Band aus Tarragona, Katalonien, gegründet 2003. Ursprünglich im Heavy und Power Metal beheimatet, entwickelten sich Ankor zu einer modernen Alternative-Metal-Band mit Metalcore-Einflüssen und erspielten sich durch ausgiebiges Touren eine wachsende internationale Fangemeinde; sie stehen bei UNFD unter Vertrag."
+        },
+        {
+          "id": "stillbirth",
+          "description": "Brutal-Death-Metal- und Deathcore-Band aus Hagen, Nordrhein-Westfalen, gegründet 1999. Bekannt für ihr augenzwinkerndes Strand- und Surf-Image, liefern Stillbirth Slam-Beatdowns, Pig Squeals und Blastbeats; sie stehen bei Reigning Phoenix Music unter Vertrag."
+        },
+        {
+          "id": "dust-bolt",
+          "description": "Thrash-Metal-Band aus Landsberg am Lech, Bayern, gegründet 2007. Dust Bolt sind für energiegeladene, rasante Liveshows bekannt und zählen zu den führenden Acts der jüngeren deutschen Thrash-Generation."
+        },
+        {
+          "id": "dodsrit",
+          "description": "Dödsrit sind eine 2017 von Christoffer Öster gegründete Black-Metal- und Crust-Band, beheimatet zwischen Borlänge, Schweden, und Amsterdam, Niederlande. Die Band verbindet atmosphärischen Black Metal mit der Rohheit von D-Beat-Crust-Punk; ihre Texte behandeln soziale und politische Themen."
+        },
+        {
+          "id": "venues",
+          "description": "Post-Hardcore-Band aus Stuttgart, ursprünglich als Break Down a Venue gegründet und 2017 in Venues umbenannt. Mit weiblichem und männlichem Gesang, harten Riffs und eingängigen Hooks veröffentlichten sie über Arising Empire die Alben Aspire (2018), Solace (2021) und Transience (2024)."
+        },
+        {
+          "id": "fleshcrawl",
+          "description": "Death-Metal-Band aus Illertissen, Bayern, gegründet 1991. Als eine der dienstältesten Old-School-Death-Metal-Bands Deutschlands haben sich Fleshcrawl dem Sound schwedischer Prägung verschrieben, zu hören etwa auf ihrem Album As Blood Rains from the Sky... We Walk the Path of Endless Fire aus dem Jahr 2000."
+        },
+        {
+          "id": "the-wildhearts",
+          "description": "Rockband aus Newcastle upon Tyne, England, 1989 von Sänger und Gitarrist Ginger nach seinem Ausstieg bei den Quireboys gegründet. Mit einer Mischung aus Hardrock-Riffs, Punk-Energie und Power-Pop-Melodien gelang ihnen 1993 mit dem Debüt Earth vs the Wildhearts der Durchbruch; Ginger ist bis heute das einzige durchgehende Mitglied."
+        },
+        {
+          "id": "hurakan",
+          "description": "Deathcore-Band aus Amiens, Frankreich, gegründet 2015. Hurakan verbinden brutalen Deathcore mit schweren Slam-Einflüssen und technischem Riffing und stehen bei Lacerated Enemy Records unter Vertrag."
+        },
+        {
+          "id": "saint-city-orchestra",
+          "description": "Irish-Folk-Punk-Band aus St. Gallen in der Schweiz. Nach Anfängen mit Coversongs veröffentlichte die Band 2017 eine selbstbetitelte EP und 2018 das Album Chaos und hat seitdem Hunderte energiegeladene Partyshows in ganz Europa gespielt."
+        },
+        {
+          "id": "servant",
+          "description": "Servant ist eine deutsche Black-Metal-Band aus Hann. Münden, Niedersachsen, gegründet 2021 und bei AOP Records unter Vertrag. Die Band spielt reich melodischen, in der zweiten Welle der 1990er-Jahre verwurzelten Black Metal mit Post-Black-Metal-Anklängen und hat mehrere gefeierte Alben veröffentlicht, darunter Death Devil Magick und Lux Ex Inferis."
+        },
+        {
+          "id": "sworn",
+          "description": "Melodic-Black-Metal-Band aus Bergen, Norwegen, gegründet 2005. Über mehrere Alben hinweg haben Sworn einen Stil verfeinert, der eisiges Tremolo-Riffing mit starken Melodien und epischen, atmosphärischen Arrangements verbindet."
+        },
+        {
+          "id": "fimbul-winter",
+          "description": "Schwedische Melodic-Death-Metal-Band, deren Mitglieder umfangreiche Erfahrung aus Bands im Umfeld von Amon Amarth mitbringen. Die junge Formation debütierte im September 2025 mit der EP What Once Was."
+        },
+        {
+          "id": "knife",
+          "description": "Blackened-Speed-Metal- und Punk-Band aus Marburg, Hessen, gegründet 2019. Zwischen rohem Heavy Metal, Black Metal und Punk angesiedelt, sind Knife für explosive Liveshows bekannt und stehen bei Napalm Records unter Vertrag."
+        },
+        {
+          "id": "ambush",
+          "description": "Traditionelle Heavy-Metal-Band aus Växjö, Schweden, gegründet 2013. Ambush spielen klassischen, riffbetonten Heavy Metal mit hohem Gesang im Stil der Größen der 1980er-Jahre und stehen bei Napalm Records unter Vertrag."
+        },
+        {
+          "id": "velvet-rush",
+          "description": "Hardrock-Band aus Hamburg um Sängerin Sandra Lian. Im Rock der 1970er-Jahre verwurzelt und mit psychedelischen Anklängen, veröffentlichten sie 2025 ihr Debütalbum Trail of Gold; ein zweites Album, Black Storm, ist für 2027 bei Frontiers Music angekündigt."
+        },
+        {
+          "id": "seasons-in-black",
+          "description": "Extreme-Metal-Band aus Neukirchen beim Heiligen Blut, Bayern, gegründet 1996. Mit einer Mischung aus Black, Death und Doom Metal veröffentlichten Seasons in Black die Alben Deadtime Stories (2005), The Swansong Diearies (2013) und Anthropocene (2025)."
+        },
+        {
+          "id": "saurom",
+          "description": "Folk-Metal-Band aus San Fernando, Andalusien, gegründet 1996. Mit einer Mischung aus keltischen, traditionellen und mittelalterlichen Einflüssen und Metal zählen Saurom zu den bekanntesten Folk-Metal-Bands Spaniens und Lateinamerikas."
+        },
+        {
+          "id": "a-secret-revealed",
+          "description": "Post-Metal-Band aus Würzburg, gegründet 2012. Ursprünglich im Post-Hardcore verwurzelt, verbinden A Secret Revealed heute düstere, vom Death Metal gefärbte Passagen mit bittersüßem, melodischem Post-Metal; sie stehen bei Lifeforce Records unter Vertrag."
+        },
+        {
+          "id": "blasmusik-illenschwang",
+          "description": "Blasmusik Illenschwang ist eine traditionelle bayerische Blaskapelle aus Wittelshofen mit einem überraschenden Dreh: Sie spielt Heavy-Metal- und Rockhymnen in klassischen Blasmusik-Arrangements. Mit ihren augenzwinkernden Neuinterpretationen von Genre-Klassikern auf Tuba, Trompete und Klarinette hat die Kapelle das Metal-Publikum für sich gewonnen."
         }
       ]
     }

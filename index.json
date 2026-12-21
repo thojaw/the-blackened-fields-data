@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-19T06:34:16Z",
+  "generatedAt": "2026-12-21T22:52:40Z",
   "festivals": [
     {
       "id": "summer-breeze-2026",
@@ -354,30 +354,30 @@
         "de"
       ],
       "topGenres": {
-        "Black Metal": 12,
+        "Black Metal": 13,
         "Death Metal": 4,
         "Doom Metal": 4,
         "Atmospheric Post Black Metal": 3,
+        "Atmospheric Black Metal": 2,
+        "Hellenic Black Metal": 2,
         "Pagan Black Metal": 2,
         "Alternative Rock": 1,
-        "Atmospheric Black Metal": 1,
         "Atmospheric Folk Black Metal": 1,
-        "Black Crust": 1,
-        "Cosmic Black Metal": 1
+        "Avant-garde Black Metal": 1
       },
       "completeness": {
         "stars": 2,
         "contentLevel": "partial",
         "scheduleLevel": "none",
-        "artistInfoCoverage": 0.63,
+        "artistInfoCoverage": 0.688,
         "scheduleCoverage": 0.0
       },
       "counts": {
-        "artists": 27,
+        "artists": 32,
         "stages": 3,
         "news": 1,
         "events": 0,
-        "links": 33,
+        "links": 38,
         "globalLinks": 7
       },
       "lineup": {
@@ -430,11 +430,11 @@
         "scheduleCoverage": 0.0
       },
       "counts": {
-        "artists": 28,
+        "artists": 29,
         "stages": 0,
         "news": 1,
         "events": 0,
-        "links": 34,
+        "links": 35,
         "globalLinks": 6
       },
       "lineup": {
@@ -468,39 +468,39 @@
         "de"
       ],
       "topGenres": {
-        "Black Metal": 8,
-        "Folk Metal": 5,
-        "Atmospheric Black Metal": 4,
-        "Melodic Death Metal": 2,
+        "Black Metal": 9,
+        "Folk Metal": 7,
+        "Atmospheric Black Metal": 6,
+        "Melodic Death Metal": 3,
         "Symphonic Black Metal": 2,
         "Atmospheric Post Black Metal": 1,
         "Doom Metal": 1,
-        "Post-Black Metal": 1,
-        "Post-Metal": 1,
-        "Ritual Folk": 1
+        "Pagan Black Metal": 1,
+        "Pagan Metal": 1,
+        "Post-Black Metal": 1
       },
       "completeness": {
         "stars": 3,
         "contentLevel": "complete",
         "scheduleLevel": "none",
-        "artistInfoCoverage": 0.941,
+        "artistInfoCoverage": 0.957,
         "scheduleCoverage": 0.0
       },
       "counts": {
-        "artists": 17,
+        "artists": 23,
         "stages": 0,
         "news": 1,
         "events": 0,
-        "links": 20,
+        "links": 26,
         "globalLinks": 6
       },
       "lineup": {
         "top": "modest",
         "depth": "solid",
         "headliners": 6.0,
-        "core": 0.5,
-        "discovery": 0.438,
-        "scoredArtists": 16,
+        "core": 0.471,
+        "discovery": 0.471,
+        "scoredArtists": 17,
         "lowConfidence": false
       }
     },
@@ -526,16 +526,16 @@
         "de"
       ],
       "topGenres": {
-        "Metalcore": 10,
-        "Deathcore": 9,
-        "Melodic Death Metal": 7,
-        "Power Metal": 6,
-        "Black Metal": 5,
-        "Folk Metal": 5,
-        "Heavy Metal": 4,
-        "Thrash Metal": 4,
-        "Alternative Metal": 3,
-        "Death Metal": 3
+        "Metalcore": 17,
+        "Deathcore": 11,
+        "Black Metal": 8,
+        "Melodic Death Metal": 8,
+        "Power Metal": 7,
+        "Folk Metal": 6,
+        "Heavy Metal": 6,
+        "Alternative Metal": 5,
+        "Death Metal": 5,
+        "Thrash Metal": 5
       },
       "completeness": {
         "stars": 3,
@@ -545,20 +545,20 @@
         "scheduleCoverage": 0.0
       },
       "counts": {
-        "artists": 63,
+        "artists": 92,
         "stages": 4,
         "news": 0,
         "events": 0,
-        "links": 71,
+        "links": 99,
         "globalLinks": 9
       },
       "lineup": {
         "top": "stars",
         "depth": "deep",
         "headliners": 8.7,
-        "core": 0.78,
-        "discovery": 0.119,
-        "scoredArtists": 59,
+        "core": 0.734,
+        "discovery": 0.141,
+        "scoredArtists": 64,
         "lowConfidence": false
       }
     }
