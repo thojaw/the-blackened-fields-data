@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T22:52:40Z",
+  "generatedAt": "2026-12-21T22:52:49Z",
   "festivals": [
     {
       "id": "summer-breeze-2026",
@@ -343,7 +343,7 @@
       "defaultLang": "en",
       "utcOffsetHours": 1,
       "runningOrderExists": false,
-      "version": 4,
+      "version": 5,
       "visible": true,
       "festivalDays": [
         "2027-03-27",
@@ -399,7 +399,7 @@
       "defaultLang": "en",
       "utcOffsetHours": 2,
       "runningOrderExists": false,
-      "version": 8,
+      "version": 9,
       "visible": true,
       "festivalDays": [
         "2027-04-01",
@@ -456,7 +456,7 @@
       "defaultLang": "en",
       "utcOffsetHours": 2,
       "runningOrderExists": false,
-      "version": 3,
+      "version": 4,
       "visible": true,
       "festivalDays": [
         "2027-05-06",
@@ -513,7 +513,7 @@
       "defaultLang": "en",
       "utcOffsetHours": 2,
       "runningOrderExists": false,
-      "version": 2,
+      "version": 3,
       "visible": true,
       "festivalDays": [
         "2027-08-18",
