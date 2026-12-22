@@ -6556,7 +6556,8 @@
         "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 9
   },
   {
     "id": "malevolence",
@@ -6572,7 +6573,8 @@
         "url": "https://open.spotify.com/artist/7KFv5Cni7kseXWHJnnejXk",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "caliban",
@@ -6587,7 +6589,8 @@
         "url": "https://open.spotify.com/artist/1oeo6cC9Fqa2bxxv67qBQL",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "nile",
@@ -6602,7 +6605,8 @@
         "url": "https://open.spotify.com/artist/3v3VSKylQE69ztn5TUVlFE",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "infected-rain",
@@ -6618,7 +6622,8 @@
         "url": "https://open.spotify.com/artist/7duRZcBRPWVChY0xOyp6DY",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "brand-of-sacrifice",
@@ -6633,7 +6638,8 @@
         "url": "https://open.spotify.com/artist/4d6Rawrese4OLF1zZCztod",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "april-art",
@@ -6649,7 +6655,8 @@
         "url": "https://open.spotify.com/artist/5SIU6vqESwt2muetzRSX7f",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "eihwar",
@@ -6665,7 +6672,8 @@
         "url": "https://open.spotify.com/artist/2VFxoCJQPfQauZujESPjQK",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "elwood-stray",
@@ -6681,7 +6689,8 @@
         "url": "https://open.spotify.com/artist/6n5DUGtIWYMurrtVt7IdZr",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "ankor",
@@ -6697,7 +6706,8 @@
         "url": "https://open.spotify.com/artist/6wADzvUWqgYWXigndo6Mmj",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "stillbirth",
@@ -6713,7 +6723,8 @@
         "url": "https://open.spotify.com/artist/3zBRwsfsphAy6eNvh2bPiG",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 4
   },
   {
     "id": "dust-bolt",
@@ -6728,7 +6739,8 @@
         "url": "https://open.spotify.com/artist/4YTVF2l3v9pGQz1QbUfg2q",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "venues",
@@ -6744,7 +6756,8 @@
         "url": "https://open.spotify.com/artist/21LZjxwncsHeKlwA2XPKEd",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "fleshcrawl",
@@ -6759,7 +6772,8 @@
         "url": "https://open.spotify.com/artist/0twjYtmupRm0bI8UxhGd0S",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 4
   },
   {
     "id": "the-wildhearts",
@@ -6774,7 +6788,8 @@
         "url": "https://open.spotify.com/artist/6bz0ztmnpeofmoFksV3DqL",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "hurakan",
@@ -6790,7 +6805,8 @@
         "url": "https://open.spotify.com/artist/5w35Gt5153qhoSwR4MVtEU",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "saint-city-orchestra",
@@ -6805,7 +6821,8 @@
         "url": "https://open.spotify.com/artist/76O3cqwlJRuvMLP07lD2I2",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "sworn",
@@ -6820,7 +6837,8 @@
         "url": "https://open.spotify.com/artist/08gKW64lS9Yfg79BZIc4PS",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "knife",
@@ -6836,7 +6854,8 @@
         "url": "https://open.spotify.com/artist/2k5WPvJQocZ1nqyPjIwB1K",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "ambush",
@@ -6851,7 +6870,8 @@
         "url": "https://open.spotify.com/artist/5ZnuwxU3BQDmhQSdZO743a",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "velvet-rush",
@@ -6866,7 +6886,8 @@
         "url": "https://open.spotify.com/artist/2MorUzc2WoEC4CA8VKjRuK",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "seasons-in-black",
@@ -6882,7 +6903,8 @@
         "url": "https://open.spotify.com/artist/7wD8wvpCVxcQhLC9eoTGO1",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 2
   },
   {
     "id": "saurom",
@@ -6898,7 +6920,8 @@
         "url": "https://open.spotify.com/artist/4B2Iosqk1yAbGbx08My1fM",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "a-secret-revealed",
@@ -6913,7 +6936,8 @@
         "url": "https://open.spotify.com/artist/0Sa8qyZPDCC0MIsYfbL9e0",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 2
   },
   {
     "id": "rotting-christ",
@@ -6928,7 +6952,8 @@
         "url": "https://open.spotify.com/artist/7FhkwcO8Jd7BRWdllBpXBJ",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 7
   },
   {
     "id": "thy-catafalque",
@@ -6943,7 +6968,8 @@
         "url": "https://open.spotify.com/artist/4sgTqbA7htxYkRRJBPZIom",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "sunken",
@@ -6958,7 +6984,8 @@
         "url": "https://open.spotify.com/artist/3HfXtfhLJqJALdgoWAnjKt",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 4
   },
   {
     "id": "nazghor",
@@ -6973,7 +7000,8 @@
         "url": "https://open.spotify.com/artist/1Yj3Q9JEqpFCytALOgE1oI",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "fvneral-fvkk",
@@ -6988,7 +7016,8 @@
         "url": "https://open.spotify.com/artist/5HCmYx7K5dk5s2iPBVqsov",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "kampfar",
@@ -7003,7 +7032,8 @@
         "url": "https://open.spotify.com/artist/35nZyw3d7OIbhGeqBEPIYQ",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   },
   {
     "id": "mahnwache",
@@ -7018,7 +7048,8 @@
         "url": "https://open.spotify.com/artist/3VpeFffs8oP9DvUPJaAhxF",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 1
   },
   {
     "id": "schwarzwasser",
@@ -7033,7 +7064,8 @@
         "url": "https://open.spotify.com/artist/3GtxaBH62zmzCREWCL5Rdr",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 4
   },
   {
     "id": "suidakra",
@@ -7049,7 +7081,8 @@
         "url": "https://open.spotify.com/artist/77H7WLYHNHy0klUy1fGXIi",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 6
   },
   {
     "id": "surturs-lohe",
@@ -7064,7 +7097,8 @@
         "url": "https://open.spotify.com/artist/2xbOpaJ8n2zn5zcLtmdWPM",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 1
   },
   {
     "id": "wolfchant",
@@ -7080,6 +7114,7 @@
         "url": "https://open.spotify.com/artist/0Y0EyuFJzMezpfiqN2060f",
         "type": "spotify"
       }
-    ]
+    ],
+    "popularity": 5
   }
 ]
