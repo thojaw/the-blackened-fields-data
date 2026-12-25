@@ -168,22 +168,25 @@ Foo Fest 2028 lineup just dropped, add it."
    silent gap here is more likely a missed search than a genuine absence.
 
 10. **Check popularity coverage.** Step 8's chained pipeline also runs
-    `enrich-popularity.mjs` against every artist it just registered, the same
-    "safely against only the touched ids" pattern as the Spotify/link
-    enrichment in step 9. It needs `LASTFM_API_KEY`, which most local/agent
-    dev environments won't have — that's expected, not a failure to fix: the
-    script fails soft and reports the still-`null` ids in the JSON summary's
-    `needsManualReview.unscoredPopularity`. **Never leave those artists at
-    `popularity: null` silently** — the app's tiering UI treats a missing
-    value as the *lowest possible* score, which visibly mis-tiers a
-    well-known act (this happened for real: HammerFall and Electric Callboy
-    both landed in the smallest-font tier after an intake that predated this
-    step — see `docs/history.md`, 2026-09-18). List every unscored id in your
-    PR summary, and after the PR is merged to `main`, trigger the repo's
-    "Enrich artist popularity" GitHub Actions workflow
-    (`.github/workflows/enrich-popularity.yml`, `workflow_dispatch`, runs
-    against the `LASTFM_API_KEY` repo secret) to backfill them — don't just
-    leave the gap for someone else to notice later.
+    `enrich-popularity.mjs` against every artist it just registered (Spotify
+    monthly listeners from the artist's Spotify link, falling back to Deezer
+    fans; no API key needed — see AGENTS.md "Popularity"). Because Spotify
+    links are usually only added in step 9, most new artists get scored via
+    a Deezer name search at that point. Once step 9 is done, re-score the
+    new ids from their Spotify links:
+    `node scripts/enrich-popularity.mjs artists.json --force --ids=<id,id,...> --write`.
+    Check the report: a `via search` Deezer hit with a tiny fan count can be
+    a same-named unrelated act. Artists neither source resolves stay
+    `null` and are listed in the JSON summary's
+    `needsManualReview.unscoredPopularity` / the report's "left unset" line.
+    **Never leave those artists at `popularity: null` silently** — the
+    app's tiering UI treats a missing value as the *lowest possible* score,
+    which visibly mis-tiers a well-known act (this happened for real:
+    HammerFall and Electric Callboy both landed in the smallest-font tier
+    after an intake that predated this step — see `docs/history.md`,
+    2026-09-18). Add a Spotify/Deezer link and re-run, or set a value by
+    hand on the Spotify-listener scale in AGENTS.md, and list any you
+    hand-set or left unscored in your PR summary.
 
 11. **Branch, commit, push, open a PR** (`gh pr create`) summarizing what was
     added — artist list, translation coverage, Spotify link coverage (and

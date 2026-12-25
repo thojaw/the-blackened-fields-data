@@ -377,61 +377,86 @@ metal's own biggest touring names.
   table, not a linear or single-formula scale — see Methodology.
 
 **Methodology:** `scripts/enrich-popularity.mjs` backfills this field from
-Last.fm's `artist.getinfo` `listeners` count (lifetime unique listeners —
-Last.fm doesn't expose a monthly figure, but it's a stable, comparable,
-free-to-query proxy across artists). The count is bucketed against
-`POPULARITY_THRESHOLDS`, a hand-set `[minListeners, score]` table in the
-script, currently:
+two free, keyless sources, first match wins:
 
-| listeners ≥ | score |
-| ----------- | ----- |
-| 3,000,000   | 10    |
-| 1,200,000   | 9     |
-| 500,000     | 8     |
-| 180,000     | 7     |
-| 60,000      | 6     |
-| 20,000      | 5     |
-| 6,000       | 4     |
-| 1,500       | 3     |
-| 300         | 2     |
-| 0           | 1     |
+1. **Spotify monthly listeners** (rolling 28 days), read from the public
+   artist page behind the entry's `spotify` link (its `og:description`
+   meta tag, e.g. "Artist · 594.5K monthly listeners."). Only works for
+   entries that have a `spotify` link, so adding one is the easiest way to
+   get an artist scored. A page showing 0 listeners usually means the link
+   points at an empty duplicate profile, so it falls through to Deezer.
+2. **Deezer fans** (`nb_fan`) from Deezer's official public API
+   (`api.deezer.com`). Uses the entry's `deezer` link if present;
+   otherwise an artist search that only accepts an exact (normalized) name
+   match, and among several exact matches only one with at least 10x the
+   fans of the next (Deezer often has near-empty duplicate profiles).
+   Generic names (e.g. "Speed", "Serpents") can still hit an unrelated act,
+   so treat `via search` results with tiny fan counts with suspicion.
+
+An artist neither source resolves is **left unset** and listed at the end
+of the report, never scored `1` by default: add a `spotify`/`deezer` link
+to its registry entry and re-run, or set a value by hand.
+
+Each count is bucketed against its own hand-set `[minCount, score]` table
+in the script:
+
+| Spotify monthly listeners ≥ | Deezer fans ≥ | score |
+| --------------------------- | ------------- | ----- |
+| 3,000,000                   | 800,000       | 10    |
+| 1,000,000                   | 250,000       | 9     |
+| 400,000                     | 80,000        | 8     |
+| 100,000                     | 16,000        | 7     |
+| 30,000                      | 4,500         | 6     |
+| 12,000                      | 1,500         | 5     |
+| 4,500                       | 450           | 4     |
+| 1,800                       | 120           | 3     |
+| 800                         | 20            | 2     |
+| 0                           | 0             | 1     |
+
+The Spotify table is the one used to hand-score 35 artists in December
+2026; the Deezer table puts each boundary at the geometric midpoint between
+the median fan counts of adjacent scores across the registry at that time.
+Both are anchored on Slayer (3.4M listeners / 942k fans = 10) and Testament
+(1.1M / 279k = 9).
 
 A single continuous log formula was tried first and rejected: with a fixed
 step size per point, two artists within roughly the same factor of each
 other always land on the same integer no matter what tier boundary sits
-between them (e.g. Alestorm at 478k and Testament at 1.09M listeners both
-rounded to 8), while a much bigger, more meaningful gap could compress into
-just 2-3 points (e.g. Warfield at 17k listeners only landing 3 points below
-that same 8). A table fixes this by placing each boundary deliberately —
-more resolution across the thousands-to-low-hundred-thousands range where
-most of a metal festival's actual lineup sits, less resolution above ~1M
-where everyone left is already headliner-caliber and finer distinctions
-stop being meaningful. **Tune the table directly** if a run's output
-doesn't match scene judgment for a batch of artists — that's a sign the
-boundaries need adjusting, not that the artists are wrong. An artist
-Last.fm has no record of at all also gets `1` — no streaming footprint is
-itself the strongest available "least popular" signal, not something to
-leave unset.
-
-A Spotify-based source (Spotify's 0-100 `popularity` field) was tried and
-abandoned: for developer apps created since Spotify's late-2024 API
-lockdown, `popularity` (and `followers`, `genres`) are silently stripped
-from Artist objects returned by `/search` and `/artists/{id}` unless the
-app has "Extended Quota Mode" approval, which Spotify only grants to
-large-scale commercial apps — not available to a self-serve app like this
-one's. Confirmed live against this repo's own Spotify app: a raw search
-response for "Metallica" came back with `name`/`id`/`images`/`uri` but no
-`popularity` key at all. Last.fm remains the only viable automated source.
+between them, while a much bigger, more meaningful gap could compress into
+just 2-3 points. A table fixes this by placing each boundary deliberately —
+more resolution across the low-thousands-to-hundred-thousands range where
+most of a metal festival's actual lineup sits, less resolution at the top
+where everyone left is already headliner-caliber. **Tune the tables
+directly** if a run's output doesn't match scene judgment for a batch of
+artists — that's a sign the boundaries need adjusting, not that the
+artists are wrong.
 
 ```
-LASTFM_API_KEY=xxx node scripts/enrich-popularity.mjs artists.json --write
+node scripts/enrich-popularity.mjs artists.json            # dry run, report only
+node scripts/enrich-popularity.mjs artists.json --write    # fill unset values
 ```
 
-This is a blunt, single-source proxy, not a rigorous metric: Last.fm's
-global listener count isn't genre-scoped, so a metal-adjacent act with a
-single song that crossed over into wider listening can score higher than
-its actual standing in the metal scene, and a fast-rising act can be
-under-counted if Last.fm hasn't caught up yet. Treat low-confidence or
+The "Enrich artist popularity" GitHub Actions workflow runs the same thing
+(`workflow_dispatch`; `force` re-scores everyone, `dry_run` only prints the
+report). No secret is needed.
+
+**Sources that don't work (as of December 2026):**
+- **Last.fm** (`artist.getinfo` listeners, the original source until
+  2026-12): now answers with error 33 "Pro Required" for free API keys.
+- **Spotify Web API** (`popularity`/`followers` fields): stripped from
+  Artist objects for development-mode apps since the late-2024 lockdown,
+  tightened again in February 2026 (Premium account required, fields
+  removed); only "Extended Quota Mode" apps get them, which a self-serve
+  app like this one can't obtain. The public artist page used above is a
+  different, unofficial route and could break if Spotify changes that page.
+- ListenBrainz needs MusicBrainz ids per artist; YouTube needs an API key
+  and channel matching; Metal Archives has no popularity figure;
+  Chartmetric/Songstats/Soundcharts are paid.
+
+This is a blunt proxy, not a rigorous metric: streaming numbers aren't
+genre-scoped, so a metal-adjacent act with a crossover hit can score higher
+than its standing in the metal scene, and Spotify's monthly figure moves
+with releases and touring (a viral act can jump several points). Treat
 surprising results (run without `--write` first to review the report) as a
 starting point for a manual sanity check, not a final answer — adjust by
 hand where scene knowledge clearly disagrees with the computed bucket.

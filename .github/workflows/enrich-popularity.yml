@@ -1,10 +1,18 @@
 name: Enrich artist popularity
 
+# Scores artists.json entries without a popularity value from Spotify monthly
+# listeners (public artist page), falling back to Deezer fans (public API).
+# No secrets needed -- see AGENTS.md "Popularity".
+
 on:
   workflow_dispatch:
     inputs:
       force:
         description: "Re-lookup and overwrite artists that already have a popularity value"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Only print the report, don't commit anything"
         type: boolean
         default: false
 
@@ -25,16 +33,18 @@ jobs:
           node-version: 20
 
       - name: Run popularity enrichment
-        env:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
         run: |
-          ARGS="artists.json --write"
+          ARGS="artists.json"
+          if [ "${{ github.event.inputs.dry_run }}" != "true" ]; then
+            ARGS="$ARGS --write"
+          fi
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
             ARGS="$ARGS --force"
           fi
           node scripts/enrich-popularity.mjs $ARGS
 
       - name: Commit and push if changed
+        if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
           if git diff --quiet; then
             echo "Nothing to enrich"
