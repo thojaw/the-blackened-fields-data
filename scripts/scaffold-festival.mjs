@@ -7,10 +7,10 @@
 // links, enrich-popularity.mjs for the popularity registry field,
 // validate-artists.py --check-festivals, generate-index.py) so the whole
 // thing lands in one already-consistent commit instead of a dozen manual
-// steps. Popularity enrichment needs LASTFM_API_KEY, which most local dev
-// environments won't have -- it fails soft and reports any still-unscored
-// artist ids in needsManualReview.unscoredPopularity instead of erroring;
-// see .claude/skills/festival-intake/SKILL.md for the follow-up.
+// steps. Popularity enrichment (Spotify listeners / Deezer fans, no key
+// needed) fails soft: any artist neither source could resolve is reported in
+// needsManualReview.unscoredPopularity instead of erroring; see
+// .claude/skills/festival-intake/SKILL.md for the follow-up.
 //
 // This script does NOT write descriptions, pick images, verify facts, or
 // resolve genuine artist-identity collisions -- that's still a research/
@@ -294,12 +294,10 @@ async function enrichLinksSafely(globalIds) {
 // touched, so newly scaffolded artists don't silently sit at
 // popularity: null forever -- the app's tiering UI treats a missing value
 // as the *lowest* possible score, which mis-tiers well-known acts (see
-// docs/history.md, 2026-09-18). Needs LASTFM_API_KEY, which most local dev
-// environments won't have -- that's expected, not an error: this fails soft
-// and the caller (cmdCreate/cmdAddArtists) reports which ids are still
-// unscored so the intake PR can call it out and a follow-up run of the
-// "Enrich artist popularity" GitHub Actions workflow (workflow_dispatch on
-// main, uses the repo's LASTFM_API_KEY secret) can backfill them later.
+// docs/history.md, 2026-09-18). Fails soft: an artist with no Spotify link
+// and no unambiguous Deezer match stays unscored, and the caller
+// (cmdCreate/cmdAddArtists) reports those ids so the intake PR can call them
+// out (add a link and re-run enrich-popularity.mjs, or set a value by hand).
 async function enrichPopularitySafely(globalIds) {
   const registryPath = path.join(REPO_ROOT, "artists.json");
   const registry = JSON.parse(await readFile(registryPath, "utf8"));
@@ -362,11 +360,11 @@ async function runPipeline(festivalRelPath, touchedIds) {
     for (const m of mismatched) console.warn(`    ${m.id}: expected country "${m.expected}", MusicBrainz said "${m.got}"`);
   }
 
-  console.log("Enriching popularity (Last.fm)...");
+  console.log("Enriching popularity (Spotify/Deezer)...");
   const { scored, unscored } = await enrichPopularitySafely(globalIds);
   if (scored.length) console.log(`  scored: ${scored.join(", ")}`);
   if (unscored.length) {
-    console.warn("  UNSCORED -- LASTFM_API_KEY missing/failed locally, popularity left null:");
+    console.warn("  UNSCORED -- no Spotify listener count or unambiguous Deezer match, popularity left null:");
     for (const id of unscored) console.warn(`    ${id}`);
   }
 
