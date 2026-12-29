@@ -7116,5 +7116,464 @@
       }
     ],
     "popularity": 5
+  },
+  {
+    "id": "schlachtschussel",
+    "name": "Schlachtschüssel",
+    "description": "Schlachtschüssel are a heavy metal cover band from Franconia, Germany, founded in 2001. With more than 250 shows behind them, they play a hard-hitting set of songs by acts such as Amon Amarth, Kreator, Kataklysm, Dimmu Borgir, Children of Bodom, In Extremo and In Flames.",
+    "genres": [
+      "Heavy Metal",
+      "Melodic Death Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://schlachtschuessel.de/",
+        "type": "web",
+        "label": "Website"
+      }
+    ],
+    "popularity": 1
+  },
+  {
+    "id": "suicide-silence",
+    "name": "Suicide Silence",
+    "description": "Suicide Silence are an American deathcore band from Riverside, California, formed in 2002 and one of the genre's defining acts. After the death of original vocalist Mitch Lucker in 2012, Eddie Hermida took over the microphone; the band returned to Century Media for Remember... You Must Die (2023) and Graceless (2026).",
+    "genres": [
+      "Deathcore"
+    ],
+    "country": "us",
+    "popularity": 8,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/6HZr7Fs2VfV1PYHIwo8Ylc",
+        "type": "spotify"
+      },
+      {
+        "url": "https://www.suicidesilence.net/",
+        "type": "web",
+        "label": "Website"
+      }
+    ]
+  },
+  {
+    "id": "to-the-grave",
+    "name": "To The Grave",
+    "description": "To The Grave are an Australian deathcore band from Sydney, formed in 2010 and fronted by vocalist Dane Evans since 2014. Known for their outspoken vegan and animal-rights lyrics, they debuted with Expect Resistance (2014) and released Liberation Front in 2026.",
+    "genres": [
+      "Deathcore"
+    ],
+    "country": "au",
+    "popularity": 6,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ",
+        "type": "spotify"
+      },
+      {
+        "url": "https://tothegraveau.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://tothegraveau.com/",
+        "type": "web",
+        "label": "Website"
+      }
+    ]
+  },
+  {
+    "id": "the-gloom-in-the-corner",
+    "name": "The Gloom In The Corner",
+    "description": "The Gloom In The Corner are an Australian metalcore band from Melbourne, started in 2016 by vocalist Mikey Arthur. Describing their story-driven sound as \"cinemacore\", they have released the albums Flesh & Bones (2019), Trinity (2022) and Royal Discordance (2026).",
+    "genres": [
+      "Metalcore"
+    ],
+    "country": "au",
+    "popularity": 6,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/4dJTtqdQ6GlgNr8TNkzh65",
+        "type": "spotify"
+      },
+      {
+        "url": "https://www.facebook.com/tgitcband/",
+        "type": "facebook"
+      }
+    ]
+  },
+  {
+    "id": "lesson-in-violence",
+    "name": "Lesson in Violence",
+    "description": "Lesson in Violence are a German thrash metal band from Schweinfurt in Lower Franconia, formed in 2019. They released their debut album The Thrashfall of Mankind in 2022, followed by No Need for Death (2024) on Iron Shield Records.",
+    "genres": [
+      "Thrash Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://lessoninviolence.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://open.spotify.com/artist/3rq6D8mDaj9AtIkxu5iQIL",
+        "type": "spotify"
+      },
+      {
+        "url": "https://lessoninviolence.com/",
+        "type": "web",
+        "label": "Website"
+      },
+      {
+        "url": "https://www.facebook.com/lessoninviolencebandofficial",
+        "type": "facebook"
+      },
+      {
+        "url": "https://www.instagram.com/lessoninviolencebandofficial/",
+        "type": "instagram"
+      },
+      {
+        "url": "https://www.youtube.com/channel/UCWFo0hMVjoACCMCw_ruC1HA",
+        "type": "youtube"
+      }
+    ],
+    "popularity": 1
+  },
+  {
+    "id": "warpath",
+    "name": "Warpath",
+    "description": "Warpath are a German thrash metal band from Hamburg, formed in 1991. They released four albums in the 1990s, starting with When War Begins... Truth Disappears (1992), split up in 1998 and returned in 2015, since releasing Bullets for a Desert Session (2017), Filthy Bastard Culture (2018) and Disharmonic Revelations (2022).",
+    "genres": [
+      "Thrash Metal"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/5sGl7Zs6tkBa0Q7nohRCz8",
+        "type": "spotify"
+      },
+      {
+        "url": "https://www.facebook.com/WarpathHamburg",
+        "type": "facebook"
+      },
+      {
+        "url": "https://www.instagram.com/warpath_germany/",
+        "type": "instagram"
+      },
+      {
+        "url": "https://www.youtube.com/channel/UCAoIWGU9y54PSoCD9P-ZcJw",
+        "type": "youtube"
+      },
+      {
+        "url": "https://warpath-de.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://www.warpath-germany.com/",
+        "type": "web",
+        "label": "Website"
+      }
+    ],
+    "popularity": 2
+  },
+  {
+    "id": "krood",
+    "name": "Krood",
+    "description": "Krood are a heavy rock band from Bamberg, Germany, founded in August 2022; their name is derived from the word \"crude\". They play gritty, blues-tinged heavy rock with stoner leanings and released their debut EP Bring da Shit Back in 2024.",
+    "genres": [
+      "Heavy Rock",
+      "Stoner Rock"
+    ],
+    "country": "de",
+    "popularity": 1,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/3qMSgP97E3ruLLQDxkSge2",
+        "type": "spotify"
+      },
+      {
+        "url": "https://krood.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://www.facebook.com/Krood.Band/",
+        "type": "facebook"
+      }
+    ]
+  },
+  {
+    "id": "fastbeat-superchargers",
+    "name": "Fastbeat Superchargers",
+    "description": "Fastbeat Superchargers are a high-energy rock band from Bamberg, Germany, mixing hard rock with blues-infused stoner, a touch of metal and a heavy dose of southern rock. They have released the albums Hellbuilt (2009) and Fallen Cross (2017) and the single The Forever War (2023).",
+    "genres": [
+      "Hard Rock",
+      "Stoner Rock",
+      "Southern Rock"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "https://superchargers.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://superchargers.de/",
+        "type": "web",
+        "label": "Website"
+      },
+      {
+        "url": "https://open.spotify.com/artist/0uFn8qFdsnbe75aVID4KxL",
+        "type": "spotify"
+      }
+    ],
+    "popularity": 1
+  },
+  {
+    "id": "endless-scream",
+    "name": "Endless Scream",
+    "description": "Endless Scream are a German melodic death metal and metalcore band from Bullenheim in Lower Franconia, formed in 2012. They released their debut album Absolution independently in 2018.",
+    "genres": [
+      "Melodic Death Metal",
+      "Metalcore"
+    ],
+    "country": "de",
+    "popularity": 1,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/57itYQl2QzgeHAB1gwo5eO",
+        "type": "spotify"
+      },
+      {
+        "url": "https://www.facebook.com/people/Endless-Scream-bandofficial/100066537259865/",
+        "type": "facebook"
+      }
+    ]
+  },
+  {
+    "id": "still-slayer",
+    "name": "Still Slayer",
+    "description": "Still Slayer are a Swiss Slayer tribute band founded in 2018, after the original band said goodbye to the stage. The four musicians, whose members also play or have played in bands such as Messiah, GurD and Requiem, pay homage to the thrash metal of their youth.",
+    "genres": [
+      "Thrash Metal"
+    ],
+    "country": "ch",
+    "links": [
+      {
+        "url": "https://www.stillslayer.ch/",
+        "type": "web",
+        "label": "Website"
+      }
+    ],
+    "popularity": 1
+  },
+  {
+    "id": "j-b-o",
+    "name": "J.B.O.",
+    "description": "J.B.O. are a German comedy metal band from Erlangen, founded in 1989 by Vito C. and Hannes \"G.Laber\" Holzmann. Originally called James Blast Orchester, they shortened the name in 1996 after James Last threatened legal action. Famous for their pink outfits and parodies of rock and pop songs, they have also written more and more original material since 2000.",
+    "genres": [
+      "Fun Metal",
+      "Comedy Rock"
+    ],
+    "country": "de",
+    "popularity": 7,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/6xyJPaGMOPyGyVlqAU2GqE",
+        "type": "spotify"
+      },
+      {
+        "url": "https://www.jbo.de/",
+        "type": "web",
+        "label": "Website"
+      }
+    ]
+  },
+  {
+    "id": "varg",
+    "name": "Varg",
+    "description": "Varg are a German pagan metal band from Coburg, Bavaria, formed in 2005. Signed to Napalm Records, they combine melodic death metal, black metal and metalcore elements with themes of Norse mythology on albums such as Wolfszeit (2007), Das Ende aller Lügen (2016) and Ewige Wacht (2023).",
+    "genres": [
+      "Pagan Metal",
+      "Melodic Death Metal"
+    ],
+    "country": "de",
+    "popularity": 5,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/4QjcHVaUB35395GeUoRIfZ",
+        "type": "spotify"
+      },
+      {
+        "url": "https://varggermany.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://www.deezer.com/artist/338095",
+        "type": "deezer"
+      },
+      {
+        "url": "http://www.varg.de/",
+        "type": "web",
+        "label": "Website"
+      },
+      {
+        "url": "https://www.facebook.com/VargOfficial",
+        "type": "facebook"
+      },
+      {
+        "url": "https://www.instagram.com/vargofficial/",
+        "type": "instagram"
+      }
+    ]
+  },
+  {
+    "id": "winterstorm",
+    "name": "Winterstorm",
+    "description": "Winterstorm are a German power metal band from Bayreuth, Bavaria, formed in 2008. Signed to AFM Records, they sing about winter, battles and fantasy and have released five albums, from A Coming Storm (2010) to Everfrost (2023).",
+    "genres": [
+      "Power Metal"
+    ],
+    "country": "de",
+    "popularity": 4,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/61830nPl3j2Nw2R2X72ihn",
+        "type": "spotify"
+      },
+      {
+        "url": "https://www.deezer.com/artist/393877",
+        "type": "deezer"
+      },
+      {
+        "url": "https://www.winterstormarea.com/",
+        "type": "web",
+        "label": "Website"
+      },
+      {
+        "url": "https://www.facebook.com/acomingstorm",
+        "type": "facebook"
+      },
+      {
+        "url": "https://www.instagram.com/winterstorm_official/",
+        "type": "instagram"
+      }
+    ]
+  },
+  {
+    "id": "die-zwangsversteigerten-doppelhaushalften",
+    "name": "Die Zwangsversteigerten Doppelhaushälften",
+    "description": "Die Zwangsversteigerten Doppelhaushälften are a German fun punk band from the Fürth district in Franconia, formed in 1998 in Ammerndorf and named in 1999. Their raucous songs in Franconian dialect poke fun at village life, regulars' tables and everyday rural absurdities.",
+    "genres": [
+      "Punk Rock",
+      "Comedy Rock"
+    ],
+    "country": "de",
+    "links": [
+      {
+        "url": "http://www.zwangsversteiger.de/",
+        "type": "web",
+        "label": "Website"
+      },
+      {
+        "url": "https://www.facebook.com/pages/Die-Zwangsversteigerten-Doppelhaush%C3%A4lften-Offizielle-Seite/195577190455115",
+        "type": "facebook"
+      },
+      {
+        "url": "https://open.spotify.com/artist/3Sz5kTuIZ2Y7rWulmfevMk",
+        "type": "spotify"
+      }
+    ],
+    "popularity": 2
+  },
+  {
+    "id": "goregonzola",
+    "name": "Goregonzola",
+    "description": "Goregonzola are a German death metal and grindcore band from Schweinfurt in Lower Franconia, formed in 2009. The five-piece mix fast, extreme music with cheese-themed humour and an outspoken anti-fascist stance, released on the albums Cuntholz (2015) and Dick im Geschäft (2018).",
+    "genres": [
+      "Death Metal",
+      "Grindcore"
+    ],
+    "country": "de",
+    "popularity": 1,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/234JfNiun9fxo5rqXIeG8K",
+        "type": "spotify"
+      },
+      {
+        "url": "https://goregonzola.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://www.deezer.com/artist/8787496",
+        "type": "deezer"
+      }
+    ]
+  },
+  {
+    "id": "second-chapter",
+    "name": "Second Chapter",
+    "description": "Second Chapter are a German heavy and stoner metal band from Pettstadt near Bamberg, with sludge and doom influences. They released a self-titled demo EP on Bandcamp in 2018.",
+    "genres": [
+      "Heavy Metal",
+      "Stoner Metal"
+    ],
+    "country": "de",
+    "popularity": 1,
+    "links": [
+      {
+        "url": "https://second-chapter.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://www.facebook.com/secondchaptermetal",
+        "type": "facebook"
+      }
+    ]
+  },
+  {
+    "id": "nuclear-jesus",
+    "name": "Nuclear Jesus",
+    "description": "Nuclear Jesus are part of the club and festival circuit of the regional metal scene. No verified biographical details about the act were available at the time of writing.",
+    "links": [
+      {
+        "url": "https://www.instagram.com/nuclear_jesus/",
+        "type": "instagram"
+      }
+    ],
+    "popularity": 1
+  },
+  {
+    "id": "dark-red-dawn",
+    "name": "Dark Red Dawn",
+    "description": "Dark Red Dawn are a four-piece hard rock and heavy metal band from Forchheim in Upper Franconia, with groove metal influences. Their debut EP Born from Fire is about rising up and facing new challenges.",
+    "genres": [
+      "Hard Rock",
+      "Heavy Metal"
+    ],
+    "country": "de",
+    "popularity": 1,
+    "links": [
+      {
+        "url": "https://open.spotify.com/artist/0JIyh9NPnstqCZu97HX9AH",
+        "type": "spotify"
+      },
+      {
+        "url": "https://darkreddawn.bandcamp.com/",
+        "type": "bandcamp"
+      },
+      {
+        "url": "https://www.darkreddawn.de/",
+        "type": "web",
+        "label": "Website"
+      },
+      {
+        "url": "https://www.facebook.com/DarkRedDawnOfficial",
+        "type": "facebook"
+      },
+      {
+        "url": "https://www.instagram.com/darkreddawn",
+        "type": "instagram"
+      }
+    ]
   }
 ]
