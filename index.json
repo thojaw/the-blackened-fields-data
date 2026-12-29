@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T23:04:36Z",
+  "generatedAt": "2026-12-29T19:06:36Z",
   "festivals": [
     {
       "id": "summer-breeze-2026",
@@ -444,6 +444,63 @@
         "core": 0.536,
         "discovery": 0.214,
         "scoredArtists": 28,
+        "lowConfidence": false
+      }
+    },
+    {
+      "id": "metal-franconia-festival-2027",
+      "slug": "metal-franconia-festival",
+      "year": 2027,
+      "name": "Metal Franconia Festival",
+      "path": "metal-franconia-festival/2027/festival.json",
+      "defaultLang": "en",
+      "utcOffsetHours": 2,
+      "runningOrderExists": false,
+      "version": 1,
+      "visible": false,
+      "festivalDays": [
+        "2027-04-22",
+        "2027-04-23",
+        "2027-04-24"
+      ],
+      "isMultiStage": false,
+      "translationLangs": [
+        "de"
+      ],
+      "topGenres": {
+        "Heavy Metal": 3,
+        "Melodic Death Metal": 3,
+        "Thrash Metal": 3,
+        "Comedy Rock": 2,
+        "Deathcore": 2,
+        "Hard Rock": 2,
+        "Metalcore": 2,
+        "Power Metal": 2,
+        "Stoner Rock": 2,
+        "Death Metal": 1
+      },
+      "completeness": {
+        "stars": 3,
+        "contentLevel": "complete",
+        "scheduleLevel": "none",
+        "artistInfoCoverage": 1.0,
+        "scheduleCoverage": 0.0
+      },
+      "counts": {
+        "artists": 20,
+        "stages": 0,
+        "news": 1,
+        "events": 0,
+        "links": 22,
+        "globalLinks": 6
+      },
+      "lineup": {
+        "top": "strong",
+        "depth": "discovery",
+        "headliners": 7.3,
+        "core": 0.35,
+        "discovery": 0.6,
+        "scoredArtists": 20,
         "lowConfidence": false
       }
     },

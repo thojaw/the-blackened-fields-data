@@ -1,0 +1,593 @@
+{
+  "id": "metal-franconia-festival-2027",
+  "name": "Metal Franconia Festival",
+  "version": 1,
+  "year": 2027,
+  "defaultLang": "en",
+  "visible": false,
+  "runningOrderExists": false,
+  "utcOffsetHours": 2,
+  "festivalDays": [
+    "2027-04-22",
+    "2027-04-23",
+    "2027-04-24"
+  ],
+  "news": [
+    {
+      "id": "n1",
+      "title": "15th anniversary: three days for once",
+      "body": "For its 15th edition the Metal Franconia Festival in Geiselwind runs for three days for once: a warm-up party on Thursday is included in the weekend ticket. The day split of the lineup follows the festival's own announcement graphics; set times have not been published yet.",
+      "date": "2026-12-29"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "label": "Website",
+      "url": "https://www.metal-franconia.de/"
+    },
+    {
+      "id": "l2",
+      "label": "Weekend ticket",
+      "url": "https://www.metal-franconia.de/shop/WE-Ticket-p599895836/"
+    },
+    {
+      "id": "l3",
+      "label": "Day ticket",
+      "url": "https://www.metal-franconia.de/shop/Tages-Ticket-p599895891/"
+    },
+    {
+      "id": "l4",
+      "label": "Festival FAQ",
+      "url": "https://www.metal-franconia.de/festival-faq/"
+    },
+    {
+      "id": "l5",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/metalfranconiafestival",
+      "type": "facebook"
+    },
+    {
+      "id": "l6",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/metal_franconia_festival/",
+      "type": "instagram"
+    },
+    {
+      "id": "la2",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/6HZr7Fs2VfV1PYHIwo8Ylc",
+      "type": "spotify",
+      "artistId": "a2"
+    },
+    {
+      "id": "la3",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/5ctFffJBdJe8PZL7W7NeML",
+      "type": "spotify",
+      "artistId": "a3"
+    },
+    {
+      "id": "la4",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ",
+      "type": "spotify",
+      "artistId": "a4"
+    },
+    {
+      "id": "la5",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/4dJTtqdQ6GlgNr8TNkzh65",
+      "type": "spotify",
+      "artistId": "a5"
+    },
+    {
+      "id": "la6",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3rq6D8mDaj9AtIkxu5iQIL",
+      "type": "spotify",
+      "artistId": "a6"
+    },
+    {
+      "id": "la7",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/5sGl7Zs6tkBa0Q7nohRCz8",
+      "type": "spotify",
+      "artistId": "a7"
+    },
+    {
+      "id": "la8",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3qMSgP97E3ruLLQDxkSge2",
+      "type": "spotify",
+      "artistId": "a8"
+    },
+    {
+      "id": "la9",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/0uFn8qFdsnbe75aVID4KxL",
+      "type": "spotify",
+      "artistId": "a9"
+    },
+    {
+      "id": "la10",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/57itYQl2QzgeHAB1gwo5eO",
+      "type": "spotify",
+      "artistId": "a10"
+    },
+    {
+      "id": "la12",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/6xyJPaGMOPyGyVlqAU2GqE",
+      "type": "spotify",
+      "artistId": "a12"
+    },
+    {
+      "id": "la13",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/7DXUeaMULtMVFmmaKFzH3E",
+      "type": "spotify",
+      "artistId": "a13"
+    },
+    {
+      "id": "la14",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/4QjcHVaUB35395GeUoRIfZ",
+      "type": "spotify",
+      "artistId": "a14"
+    },
+    {
+      "id": "la15",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/61830nPl3j2Nw2R2X72ihn",
+      "type": "spotify",
+      "artistId": "a15"
+    },
+    {
+      "id": "la16",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3Sz5kTuIZ2Y7rWulmfevMk",
+      "type": "spotify",
+      "artistId": "a16"
+    },
+    {
+      "id": "la17",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/234JfNiun9fxo5rqXIeG8K",
+      "type": "spotify",
+      "artistId": "a17"
+    },
+    {
+      "id": "la20",
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/0JIyh9NPnstqCZu97HX9AH",
+      "type": "spotify",
+      "artistId": "a20"
+    }
+  ],
+  "artists": [
+    {
+      "id": "a1",
+      "name": "Schlachtschüssel",
+      "imageUrl": "a1.jpg",
+      "description": "Schlachtschüssel are a heavy metal cover band from Franconia, Germany, founded in 2001. With more than 250 shows behind them, they play a hard-hitting set of songs by acts such as Amon Amarth, Kreator, Kataklysm, Dimmu Borgir, Children of Bodom, In Extremo and In Flames.",
+      "dayDate": "2027-04-22",
+      "startTime": null,
+      "endTime": null,
+      "annotation": "Thursday warm-up party, included with weekend tickets.",
+      "genres": [
+        "Heavy Metal",
+        "Melodic Death Metal"
+      ],
+      "country": "de",
+      "globalId": "schlachtschussel"
+    },
+    {
+      "id": "a2",
+      "name": "Suicide Silence",
+      "imageUrl": "a2.jpg",
+      "description": "Suicide Silence are an American deathcore band from Riverside, California, formed in 2002 and one of the genre's defining acts. After the death of original vocalist Mitch Lucker in 2012, Eddie Hermida took over the microphone; the band returned to Century Media for Remember... You Must Die (2023) and Graceless (2026).",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Deathcore"
+      ],
+      "country": "us",
+      "globalId": "suicide-silence"
+    },
+    {
+      "id": "a3",
+      "name": "Fleshgod Apocalypse",
+      "imageUrl": "a3.jpg",
+      "description": "Italian symphonic death metal band from Rome, formed in 2007 by Francesco Paoli, formerly of Hour of Penance. Fleshgod Apocalypse are known for bombastic orchestral arrangements layered over technical death metal, with live shows that push the intensity of their recorded material even further.",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Symphonic Death Metal"
+      ],
+      "country": "it",
+      "globalId": "fleshgod-apocalypse"
+    },
+    {
+      "id": "a4",
+      "name": "To The Grave",
+      "imageUrl": "a4.jpg",
+      "description": "To The Grave are an Australian deathcore band from Sydney, formed in 2010 and fronted by vocalist Dane Evans since 2014. Known for their outspoken vegan and animal-rights lyrics, they debuted with Expect Resistance (2014) and released Liberation Front in 2026.",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Deathcore"
+      ],
+      "country": "au",
+      "globalId": "to-the-grave"
+    },
+    {
+      "id": "a5",
+      "name": "The Gloom In The Corner",
+      "imageUrl": "a5.jpg",
+      "description": "The Gloom In The Corner are an Australian metalcore band from Melbourne, started in 2016 by vocalist Mikey Arthur. Describing their story-driven sound as \"cinemacore\", they have released the albums Flesh & Bones (2019), Trinity (2022) and Royal Discordance (2026).",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Metalcore"
+      ],
+      "country": "au",
+      "globalId": "the-gloom-in-the-corner"
+    },
+    {
+      "id": "a6",
+      "name": "Lesson in Violence",
+      "imageUrl": "a6.jpg",
+      "description": "Lesson in Violence are a German thrash metal band from Schweinfurt in Lower Franconia, formed in 2019. They released their debut album The Thrashfall of Mankind in 2022, followed by No Need for Death (2024) on Iron Shield Records.",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Thrash Metal"
+      ],
+      "country": "de",
+      "globalId": "lesson-in-violence"
+    },
+    {
+      "id": "a7",
+      "name": "Warpath",
+      "imageUrl": "a7.jpg",
+      "description": "Warpath are a German thrash metal band from Hamburg, formed in 1991. They released four albums in the 1990s, starting with When War Begins... Truth Disappears (1992), split up in 1998 and returned in 2015, since releasing Bullets for a Desert Session (2017), Filthy Bastard Culture (2018) and Disharmonic Revelations (2022).",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Thrash Metal"
+      ],
+      "country": "de",
+      "globalId": "warpath"
+    },
+    {
+      "id": "a8",
+      "name": "Krood",
+      "imageUrl": "a8.jpg",
+      "description": "Krood are a heavy rock band from Bamberg, Germany, founded in August 2022; their name is derived from the word \"crude\". They play gritty, blues-tinged heavy rock with stoner leanings and released their debut EP Bring da Shit Back in 2024.",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Heavy Rock",
+        "Stoner Rock"
+      ],
+      "country": "de",
+      "globalId": "krood"
+    },
+    {
+      "id": "a9",
+      "name": "Fastbeat Superchargers",
+      "imageUrl": "a9.jpg",
+      "description": "Fastbeat Superchargers are a high-energy rock band from Bamberg, Germany, mixing hard rock with blues-infused stoner, a touch of metal and a heavy dose of southern rock. They have released the albums Hellbuilt (2009) and Fallen Cross (2017) and the single The Forever War (2023).",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Hard Rock",
+        "Stoner Rock",
+        "Southern Rock"
+      ],
+      "country": "de",
+      "globalId": "fastbeat-superchargers"
+    },
+    {
+      "id": "a10",
+      "name": "Endless Scream",
+      "imageUrl": "a10.jpg",
+      "description": "Endless Scream are a German melodic death metal and metalcore band from Bullenheim in Lower Franconia, formed in 2012. They released their debut album Absolution independently in 2018.",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Melodic Death Metal",
+        "Metalcore"
+      ],
+      "country": "de",
+      "globalId": "endless-scream"
+    },
+    {
+      "id": "a11",
+      "name": "Still Slayer",
+      "imageUrl": "a11.jpg",
+      "description": "Still Slayer are a Swiss Slayer tribute band founded in 2018, after the original band said goodbye to the stage. The four musicians, whose members also play or have played in bands such as Messiah, GurD and Requiem, pay homage to the thrash metal of their youth.",
+      "dayDate": "2027-04-23",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Thrash Metal"
+      ],
+      "country": "ch",
+      "globalId": "still-slayer"
+    },
+    {
+      "id": "a12",
+      "name": "J.B.O.",
+      "imageUrl": "a12.jpg",
+      "description": "J.B.O. are a German comedy metal band from Erlangen, founded in 1989 by Vito C. and Hannes \"G.Laber\" Holzmann. Originally called James Blast Orchester, they shortened the name in 1996 after James Last threatened legal action. Famous for their pink outfits and parodies of rock and pop songs, they have also written more and more original material since 2000.",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Fun Metal",
+        "Comedy Rock"
+      ],
+      "country": "de",
+      "globalId": "j-b-o"
+    },
+    {
+      "id": "a13",
+      "name": "Warkings",
+      "imageUrl": "a13.jpg",
+      "description": "Austrian/German power metal band formed in 2018 by Serenity vocalist Georg Neuhauser. Members perform masked under warrior pseudonyms across historical eras, and their concept albums like Armageddon (2025) turn European history into bombastic power metal storytelling.",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Power Metal"
+      ],
+      "country": "at",
+      "globalId": "warkings"
+    },
+    {
+      "id": "a14",
+      "name": "Varg",
+      "imageUrl": "a14.jpg",
+      "description": "Varg are a German pagan metal band from Coburg, Bavaria, formed in 2005. Signed to Napalm Records, they combine melodic death metal, black metal and metalcore elements with themes of Norse mythology on albums such as Wolfszeit (2007), Das Ende aller Lügen (2016) and Ewige Wacht (2023).",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Pagan Metal",
+        "Melodic Death Metal"
+      ],
+      "country": "de",
+      "globalId": "varg"
+    },
+    {
+      "id": "a15",
+      "name": "Winterstorm",
+      "imageUrl": "a15.jpg",
+      "description": "Winterstorm are a German power metal band from Bayreuth, Bavaria, formed in 2008. Signed to AFM Records, they sing about winter, battles and fantasy and have released five albums, from A Coming Storm (2010) to Everfrost (2023).",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Power Metal"
+      ],
+      "country": "de",
+      "globalId": "winterstorm"
+    },
+    {
+      "id": "a16",
+      "name": "Die Zwangsversteigerten Doppelhaushälften",
+      "imageUrl": "a16.jpg",
+      "description": "Die Zwangsversteigerten Doppelhaushälften are a German fun punk band from the Fürth district in Franconia, formed in 1998 in Ammerndorf and named in 1999. Their raucous songs in Franconian dialect poke fun at village life, regulars' tables and everyday rural absurdities.",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Punk Rock",
+        "Comedy Rock"
+      ],
+      "country": "de",
+      "globalId": "die-zwangsversteigerten-doppelhaushalften"
+    },
+    {
+      "id": "a17",
+      "name": "Goregonzola",
+      "imageUrl": "a17.jpg",
+      "description": "Goregonzola are a German death metal and grindcore band from Schweinfurt in Lower Franconia, formed in 2009. The five-piece mix fast, extreme music with cheese-themed humour and an outspoken anti-fascist stance, released on the albums Cuntholz (2015) and Dick im Geschäft (2018).",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Death Metal",
+        "Grindcore"
+      ],
+      "country": "de",
+      "globalId": "goregonzola"
+    },
+    {
+      "id": "a18",
+      "name": "Second Chapter",
+      "imageUrl": "a18-c.png",
+      "description": "Second Chapter are a German heavy and stoner metal band from Pettstadt near Bamberg, with sludge and doom influences. They released a self-titled demo EP on Bandcamp in 2018.",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Heavy Metal",
+        "Stoner Metal"
+      ],
+      "country": "de",
+      "globalId": "second-chapter",
+      "imageFocus": "center"
+    },
+    {
+      "id": "a19",
+      "name": "Nuclear Jesus",
+      "imageUrl": "a19-c.png",
+      "description": "Nuclear Jesus are part of the club and festival circuit of the regional metal scene. No verified biographical details about the act were available at the time of writing.",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "globalId": "nuclear-jesus",
+      "imageFocus": "center"
+    },
+    {
+      "id": "a20",
+      "name": "Dark Red Dawn",
+      "imageUrl": "a20.jpg",
+      "description": "Dark Red Dawn are a four-piece hard rock and heavy metal band from Forchheim in Upper Franconia, with groove metal influences. Their debut EP Born from Fire is about rising up and facing new challenges.",
+      "dayDate": "2027-04-24",
+      "startTime": null,
+      "endTime": null,
+      "annotation": null,
+      "genres": [
+        "Hard Rock",
+        "Heavy Metal"
+      ],
+      "country": "de",
+      "globalId": "dark-red-dawn"
+    }
+  ],
+  "translations": [
+    {
+      "lang": "de",
+      "artists": [
+        {
+          "id": "a1",
+          "description": "Schlachtschüssel sind eine Heavy-Metal-Coverband aus Franken, gegründet 2001. Mit mehr als 250 Auftritten auf dem Buckel spielen sie ein hartes Set mit Songs von Bands wie Amon Amarth, Kreator, Kataklysm, Dimmu Borgir, Children of Bodom, In Extremo und In Flames.",
+          "annotation": "Donnerstags-Warm-up-Party, im Wochenendticket enthalten."
+        },
+        {
+          "id": "a2",
+          "description": "Suicide Silence sind eine US-amerikanische Deathcore-Band aus Riverside, Kalifornien, 2002 gegründet und eine der prägenden Bands des Genres. Nach dem Tod des ursprünglichen Sängers Mitch Lucker 2012 übernahm Eddie Hermida das Mikrofon; bei Century Media erschienen zuletzt „Remember... You Must Die“ (2023) und „Graceless“ (2026)."
+        },
+        {
+          "id": "a3",
+          "description": "Fleshgod Apocalypse sind eine italienische Symphonic-Death-Metal-Band aus Rom, 2007 von Francesco Paoli gegründet, der zuvor bei Hour of Penance spielte. Sie sind bekannt für bombastische Orchesterarrangements über technischem Death Metal und Liveshows, die die Intensität ihrer Studioaufnahmen noch übertreffen."
+        },
+        {
+          "id": "a4",
+          "description": "To The Grave sind eine australische Deathcore-Band aus Sydney, gegründet 2010 und seit 2014 mit Sänger Dane Evans am Mikrofon. Bekannt für ihre kompromisslosen Texte zu Veganismus und Tierrechten, debütierten sie mit „Expect Resistance“ (2014) und veröffentlichten 2026 „Liberation Front“."
+        },
+        {
+          "id": "a5",
+          "description": "The Gloom In The Corner sind eine australische Metalcore-Band aus Melbourne, 2016 von Sänger Mikey Arthur ins Leben gerufen. Ihren erzählerischen Sound nennen sie selbst „Cinemacore“; erschienen sind bisher die Alben „Flesh & Bones“ (2019), „Trinity“ (2022) und „Royal Discordance“ (2026)."
+        },
+        {
+          "id": "a6",
+          "description": "Lesson in Violence sind eine Thrash-Metal-Band aus Schweinfurt in Unterfranken, gegründet 2019. 2022 erschien ihr Debütalbum „The Thrashfall of Mankind“, 2024 folgte „No Need for Death“ bei Iron Shield Records."
+        },
+        {
+          "id": "a7",
+          "description": "Warpath sind eine Thrash-Metal-Band aus Hamburg, gegründet 1991. In den 1990ern veröffentlichten sie vier Alben, beginnend mit „When War Begins... Truth Disappears“ (1992), lösten sich 1998 auf und kehrten 2015 zurück; seitdem erschienen „Bullets for a Desert Session“ (2017), „Filthy Bastard Culture“ (2018) und „Disharmonic Revelations“ (2022)."
+        },
+        {
+          "id": "a8",
+          "description": "Krood sind eine Heavy-Rock-Band aus Bamberg, gegründet im August 2022; der Name leitet sich vom englischen Wort „crude“ ab. Sie spielen dreckigen, bluesig angehauchten Heavy Rock mit Stoner-Einschlag und veröffentlichten 2024 ihre Debüt-EP „Bring da Shit Back“."
+        },
+        {
+          "id": "a9",
+          "description": "Fastbeat Superchargers sind eine energiegeladene Rockband aus Bamberg, die Hard Rock mit bluesigem Stoner, einer Prise Metal und einer kräftigen Portion Southern Rock verbindet. Bisher erschienen die Alben „Hellbuilt“ (2009) und „Fallen Cross“ (2017) sowie die Single „The Forever War“ (2023)."
+        },
+        {
+          "id": "a10",
+          "description": "Endless Scream sind eine Melodic-Death-Metal- und Metalcore-Band aus Bullenheim in Unterfranken, gegründet 2012. Ihr Debütalbum „Absolution“ erschien 2018 in Eigenregie."
+        },
+        {
+          "id": "a11",
+          "description": "Still Slayer sind eine Schweizer Slayer-Tributeband, gegründet 2018, nachdem sich das Original von der Bühne verabschiedet hatte. Die vier Musiker, die auch in Bands wie Messiah, GurD und Requiem spielen oder gespielt haben, erweisen dem Thrash Metal ihrer Jugend die Ehre."
+        },
+        {
+          "id": "a12",
+          "description": "J.B.O. sind eine Spaß-Metal-Band aus Erlangen, 1989 von Vito C. und Hannes „G.Laber“ Holzmann gegründet. Ursprünglich als James Blast Orchester unterwegs, kürzten sie den Namen 1996 ab, nachdem James Last mit rechtlichen Schritten gedroht hatte. Bekannt für ihre pinken Outfits und Parodien auf Rock- und Popsongs, schreiben sie seit 2000 auch zunehmend eigene Stücke."
+        },
+        {
+          "id": "a13",
+          "description": "Warkings sind eine österreichisch-deutsche Power-Metal-Band, 2018 von Serenity-Sänger Georg Neuhauser gegründet. Die Mitglieder treten maskiert als Krieger aus verschiedenen Epochen auf, und ihre Konzeptalben wie „Armageddon“ (2025) machen europäische Geschichte zu bombastischem Power-Metal-Storytelling."
+        },
+        {
+          "id": "a14",
+          "description": "Varg sind eine Pagan-Metal-Band aus Coburg, gegründet 2005. Bei Napalm Records unter Vertrag, verbinden sie Melodic Death Metal, Black Metal und Metalcore-Elemente mit Themen aus der nordischen Mythologie, etwa auf „Wolfszeit“ (2007), „Das Ende aller Lügen“ (2016) und „Ewige Wacht“ (2023)."
+        },
+        {
+          "id": "a15",
+          "description": "Winterstorm sind eine Power-Metal-Band aus Bayreuth, gegründet 2008. Bei AFM Records unter Vertrag, singen sie über Winter, Schlachten und Fantasy und haben fünf Alben veröffentlicht, von „A Coming Storm“ (2010) bis „Everfrost“ (2023)."
+        },
+        {
+          "id": "a16",
+          "description": "Die Zwangsversteigerten Doppelhaushälften sind eine Fun-Punk-Band aus dem Landkreis Fürth, 1998 in Ammerndorf gegründet und seit 1999 unter diesem Namen unterwegs. Ihre derben Songs auf Fränkisch nehmen das Dorfleben, den Stammtisch und alltägliche Absurditäten auf dem Land aufs Korn."
+        },
+        {
+          "id": "a17",
+          "description": "Goregonzola sind eine Death-Metal- und Grindcore-Band aus Schweinfurt in Unterfranken, gegründet 2009. Die fünf Musiker verbinden schnelle, extreme Musik mit Käse-Humor und klarer antifaschistischer Haltung, zu hören auf den Alben „Cuntholz“ (2015) und „Dick im Geschäft“ (2018)."
+        },
+        {
+          "id": "a18",
+          "description": "Second Chapter sind eine Heavy- und Stoner-Metal-Band aus Pettstadt bei Bamberg mit Einflüssen aus Sludge und Doom. 2018 veröffentlichten sie eine Demo-EP auf Bandcamp."
+        },
+        {
+          "id": "a19",
+          "description": "Nuclear Jesus sind in der regionalen Metal-Club- und Festivalszene unterwegs. Zum Zeitpunkt der Erfassung lagen keine verlässlichen Informationen zur Band vor."
+        },
+        {
+          "id": "a20",
+          "description": "Dark Red Dawn sind ein Quartett aus Forchheim in Oberfranken, das Hard Rock und Heavy Metal mit Groove-Metal-Einflüssen spielt. Ihre Debüt-EP „Born from Fire“ handelt davon, sich aufzurichten und neuen Herausforderungen zu stellen."
+        }
+      ],
+      "news": [
+        {
+          "id": "n1",
+          "title": "15. Jubiläum: ausnahmsweise drei Tage",
+          "body": "Zur 15. Ausgabe geht das Metal Franconia Festival in Geiselwind ausnahmsweise über drei Tage: Die Warm-up-Party am Donnerstag ist im Wochenendticket enthalten. Die Tageszuordnung des Line-ups folgt den offiziellen Ankündigungsgrafiken des Festivals; Spielzeiten sind noch nicht veröffentlicht."
+        }
+      ],
+      "links": [
+        {
+          "id": "l1",
+          "label": "Webseite"
+        },
+        {
+          "id": "l2",
+          "label": "Wochenendticket"
+        },
+        {
+          "id": "l3",
+          "label": "Tagesticket"
+        },
+        {
+          "id": "l4",
+          "label": "Festival-FAQ"
+        }
+      ]
+    }
+  ]
+}
